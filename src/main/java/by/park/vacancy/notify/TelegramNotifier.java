@@ -39,11 +39,20 @@ public final class TelegramNotifier {
         }
 
         String header = "🆕 <b>Новые QA-вакансии</b> (" + toPublish.size() + ")";
-        sendPlainMessage(header);
+        int ok = 0;
+        if (sendPlainMessage(header)) {
+            ok++;
+        }
 
         List<String> messages = buildMessages(toPublish);
-        dispatchMessages(messages);
-        log.info("Sent {} Telegram message(s) for {} new vacancy record(s)", messages.size(), toPublish.size());
+        ok += dispatchMessages(messages);
+        if (ok == 0) {
+            log.error("Telegram send failed for all {} message(s); check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID",
+                    messages.size() + 1);
+        } else {
+            log.info("Sent {}/{} Telegram message(s) for {} new vacancy record(s)",
+                    ok, messages.size() + 1, toPublish.size());
+        }
     }
 
     List<String> buildMessages(List<VacancyResult> newEntries) {
@@ -76,19 +85,29 @@ public final class TelegramNotifier {
         }
     }
 
-    private void dispatchMessages(List<String> messages) {
+    private int dispatchMessages(List<String> messages) {
+        int ok = 0;
         for (String text : messages) {
-            sendPlainMessage(text);
+            if (sendPlainMessage(text)) {
+                ok++;
+            }
             pause();
         }
+        return ok;
     }
 
-    private void sendPlainMessage(String text) {
-        String apiUrl = "https://api.telegram.org/bot" + config.getTelegramBotToken() + "/sendMessage";
+    private boolean sendPlainMessage(String text) {
+        String token = config.getTelegramBotToken();
+        if (token.contains("=") || token.startsWith("TELEGRAM_")) {
+            log.error("TELEGRAM_BOT_TOKEN looks malformed (contains key prefix?). Use raw token only.");
+            return false;
+        }
+        String apiUrl = "https://api.telegram.org/bot" + token + "/sendMessage";
         try {
             Connection.Response response = Jsoup.connect(apiUrl)
                     .method(Connection.Method.POST)
                     .ignoreContentType(true)
+                    .ignoreHttpErrors(true)
                     .timeout(15_000)
                     .data("chat_id", config.getTelegramChatId())
                     .data("text", text)
@@ -97,9 +116,12 @@ public final class TelegramNotifier {
 
             if (response.statusCode() != 200) {
                 log.warn("Telegram API responded with {}: {}", response.statusCode(), response.body());
+                return false;
             }
+            return true;
         } catch (IOException e) {
             log.warn("Failed to send Telegram message: {}", e.getMessage());
+            return false;
         }
     }
 
