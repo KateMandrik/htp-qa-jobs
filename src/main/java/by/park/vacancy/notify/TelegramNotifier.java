@@ -38,20 +38,14 @@ public final class TelegramNotifier {
             return;
         }
 
-        String header = "🆕 <b>Новые QA-вакансии</b> (" + toPublish.size() + ")";
-        int ok = 0;
-        if (sendPlainMessage(header)) {
-            ok++;
-        }
-
         List<String> messages = buildMessages(toPublish);
-        ok += dispatchMessages(messages);
+        int ok = dispatchMessages(messages);
         if (ok == 0) {
             log.error("Telegram send failed for all {} message(s); check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID",
-                    messages.size() + 1);
+                    messages.size());
         } else {
             log.info("Sent {}/{} Telegram message(s) for {} new vacancy record(s)",
-                    ok, messages.size() + 1, toPublish.size());
+                    ok, messages.size(), toPublish.size());
         }
     }
 
