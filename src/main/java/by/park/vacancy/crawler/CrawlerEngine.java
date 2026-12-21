@@ -9,6 +9,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
@@ -21,34 +22,50 @@ public final class CrawlerEngine {
 
     private static final Logger log = LoggerFactory.getLogger(CrawlerEngine.class);
 
-    private final CareerPageFinder careerPageFinder = new CareerPageFinder();
-    private final VacancyMatcher vacancyMatcher = new VacancyMatcher();
+    private final CareerPageFinder careerPageFinder;
+    private final VacancyMatcher vacancyMatcher;
+
+    public CrawlerEngine(CareerPageFinder careerPageFinder, VacancyMatcher vacancyMatcher) {
+        this.careerPageFinder = careerPageFinder;
+        this.vacancyMatcher = vacancyMatcher;
+    }
 
     public List<VacancyResult> crawl(List<Company> companies) {
         int total = companies.size();
         AtomicInteger processed = new AtomicInteger();
         List<VacancyResult> results = new ArrayList<>();
+        Set<String> seen = new LinkedHashSet<>();
 
         ExecutorService executor = Executors.newFixedThreadPool(ScraperConfig.THREAD_POOL_SIZE);
         List<Future<List<VacancyResult>>> futures = new ArrayList<>();
 
-        for (Company company : companies) {
-            futures.add(executor.submit(() -> processCompany(company, total, processed)));
-        }
-
-        for (Future<List<VacancyResult>> future : futures) {
-            try {
-                results.addAll(future.get());
-            } catch (Exception e) {
-                log.debug("Worker failed: {}", e.getMessage());
-            }
-        }
-
-        executor.shutdown();
         try {
-            executor.awaitTermination(5, TimeUnit.MINUTES);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
+            for (Company company : companies) {
+                futures.add(executor.submit(() -> processCompany(company, total, processed)));
+            }
+
+            for (Future<List<VacancyResult>> future : futures) {
+                try {
+                    for (VacancyResult result : future.get()) {
+                        if (seen.add(result.identityKey())) {
+                            results.add(result);
+                        }
+                    }
+                } catch (Exception e) {
+                    log.warn("Worker failed: {}", e.getMessage());
+                }
+            }
+        } finally {
+            executor.shutdown();
+            try {
+                if (!executor.awaitTermination(30, TimeUnit.MINUTES)) {
+                    log.warn("Crawler did not finish in time, forcing shutdown");
+                    executor.shutdownNow();
+                }
+            } catch (InterruptedException e) {
+                executor.shutdownNow();
+                Thread.currentThread().interrupt();
+            }
         }
 
         return results;

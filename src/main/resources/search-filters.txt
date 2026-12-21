@@ -1,0 +1,124 @@
+# Search filters for QA/AQA vacancy matching.
+# Edit this file to change matching without recompiling Java.
+# Override at runtime: FILTERS_FILE env or search.filters.file in application.properties
+# Sections use [name] headers. Lines starting with # are comments. Empty lines are ignored.
+
+[job.title.patterns]
+(?iu)\bавтотестировщик\w*\b
+(?iu)\bтестировщик(?!\s+по\s+1с)\w*\b
+(?iu)\bинженер\s+по\s+(автоматизированному\s+)?тестированию\b
+(?iu)\bспециалист\s+по\s+(автоматизированному\s+)?тестированию\b
+(?iu)\bинженер[-\s]?qa\b
+(?iu)\bqa\s*/\s*aqa\b
+(?iu)\bqa\s+(automation\s+)?engineer\b
+(?iu)\bqa\s+specialist\b
+(?iu)\baqa\s+engineer\b
+(?iu)\btest\s+automation\s+engineer\b
+(?iu)\bquality\s+assurance\s+engineer\b
+(?iu)\bsdet\b
+
+[stack.keywords]
+Java
+JUnit
+TestNG
+Selenium
+Selenide
+Rest Assured
+Playwright
+
+[automation.markers]
+aqa
+sdet
+автотест
+автоматиз
+automation
+test automation
+qa automation
+
+[career.link.hints]
+career
+careers
+job
+jobs
+vacanc
+vakans
+karer
+карьер
+ваканс
+работа
+join us
+join-us
+work with us
+hiring
+opportunities
+вакансии
+открытые вакансии
+
+[standard.career.paths]
+/careers
+/career
+/jobs
+/job
+/vacancies
+/vacancy
+/vacancies.html
+/vakansii
+/vakansiya
+/karera
+/karera/
+/join-us
+/join
+/work-with-us
+/about/careers
+/about/jobs
+/company/vacancy
+/company/vacancies
+/company/jobs
+/en/careers
+/en/jobs
+/ru/vacancies
+/ru/career
+/ru/jobs
+/opportunities
+/hiring
+
+[vacancy.url.hints]
+vacanc
+vakans
+/job
+jobs
+karera
+career
+position
+opening
+hiring
+
+[excluded.path.segments]
+/services/
+/service/
+/consulting
+/product
+/solutions
+/about
+/news/
+/blog/
+/contact
+/portfolio
+
+[allowed.career.hosts]
+greenhouse.io
+lever.co
+huntflow.io
+huntflow.ru
+workable.com
+smartrecruiters.com
+ashbyhq.com
+recruitee.com
+hh.ru
+rabota.by
+career.habr.com
+geekjob.ru
+
+[priority.labels]
+high=HIGH_PRIORITY (Java)
+general=GENERAL_QA

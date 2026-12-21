@@ -1,0 +1,10 @@
+title,expectedMatch
+AQA Engineer,true
+QA Automation Engineer,true
+Автотестировщик,true
+Инженер по тестированию,true
+SDET,true
+Тестировщик по 1С,false
+Automation of business processes,false
+Quality department overview,false
+Java Developer,false
