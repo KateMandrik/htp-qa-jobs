@@ -68,7 +68,7 @@ public final class CsvExporter {
         if (csvPath == null || !Files.isRegularFile(csvPath)) {
             return keys;
         }
-        try (Reader reader = Files.newBufferedReader(csvPath, StandardCharsets.UTF_8)) {
+        try (Reader reader = openSkippingBom(csvPath)) {
             CSVParser parser = CSVFormat.DEFAULT.builder()
                     .setHeader()
                     .setSkipHeaderRecord(true)
@@ -89,6 +89,16 @@ public final class CsvExporter {
             log.warn("Could not read existing CSV for deduplication: {}", e.getMessage());
         }
         return keys;
+    }
+
+    private static Reader openSkippingBom(Path csvPath) throws IOException {
+        Reader reader = Files.newBufferedReader(csvPath, StandardCharsets.UTF_8);
+        reader.mark(1);
+        int first = reader.read();
+        if (first != 0xFEFF) {
+            reader.reset();
+        }
+        return reader;
     }
 
     private static String value(CSVRecord record, String column) {

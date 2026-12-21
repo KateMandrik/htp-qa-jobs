@@ -17,20 +17,23 @@ public final class AppConfig {
     private final String telegramChatId;
     private final boolean schedulerEnabled;
     private final int schedulerIntervalDays;
+    private final String searchFiltersFile;
 
-    private AppConfig(
+    public AppConfig(
             int parkMaxCatalogPages,
             boolean telegramEnabled,
             String telegramBotToken,
             String telegramChatId,
             boolean schedulerEnabled,
-            int schedulerIntervalDays) {
+            int schedulerIntervalDays,
+            String searchFiltersFile) {
         this.parkMaxCatalogPages = parkMaxCatalogPages;
         this.telegramEnabled = telegramEnabled;
         this.telegramBotToken = telegramBotToken != null ? telegramBotToken.trim() : "";
         this.telegramChatId = telegramChatId != null ? telegramChatId.trim() : "";
         this.schedulerEnabled = schedulerEnabled;
         this.schedulerIntervalDays = schedulerIntervalDays;
+        this.searchFiltersFile = searchFiltersFile != null ? searchFiltersFile.trim() : "";
     }
 
     public static AppConfig load() {
@@ -42,6 +45,10 @@ public final class AppConfig {
         } catch (IOException e) {
             log.warn("Could not load application.properties: {}", e.getMessage());
         }
+        return fromProperties(props);
+    }
+
+    static AppConfig fromProperties(Properties props) {
         int maxPages = parseNonNegativeInt(props.getProperty("park.max.catalog.pages", "0"), "park.max.catalog.pages");
         boolean enabled = Boolean.parseBoolean(props.getProperty("telegram.enabled", "false"));
         String token = envOrProperty("TELEGRAM_BOT_TOKEN", props.getProperty("telegram.bot.token"));
@@ -51,17 +58,29 @@ public final class AppConfig {
                 props.getProperty("scheduler.interval.days", "3"),
                 "scheduler.interval.days",
                 3);
-        return new AppConfig(maxPages, enabled, token, chatId, schedulerEnabled, intervalDays);
+        String filtersFile = firstNonBlank(
+                System.getenv("FILTERS_FILE"),
+                props.getProperty("search.filters.file"));
+        return new AppConfig(maxPages, enabled, token, chatId, schedulerEnabled, intervalDays, filtersFile);
     }
 
-  /** Environment variables override application.properties (recommended for secrets). */
-    private static String envOrProperty(String envKey, String propertyValue) {
+    /** Environment variables override application.properties (recommended for secrets). */
+    static String envOrProperty(String envKey, String propertyValue) {
         String fromEnv = System.getenv(envKey);
         if (fromEnv != null && !fromEnv.trim().isEmpty()) {
             return fromEnv.trim();
         }
-        if (propertyValue != null && !propertyValue.trim().isEmpty()) {
-            return propertyValue.trim();
+        return firstNonBlank(propertyValue);
+    }
+
+    private static String firstNonBlank(String... values) {
+        if (values == null) {
+            return "";
+        }
+        for (String value : values) {
+            if (value != null && !value.trim().isEmpty()) {
+                return value.trim();
+            }
         }
         return "";
     }
@@ -120,5 +139,9 @@ public final class AppConfig {
 
     public int getSchedulerIntervalDays() {
         return schedulerIntervalDays;
+    }
+
+    public String getSearchFiltersFile() {
+        return searchFiltersFile;
     }
 }

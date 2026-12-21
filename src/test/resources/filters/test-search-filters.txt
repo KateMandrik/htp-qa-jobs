@@ -1,0 +1,36 @@
+# Test-only filters. Production titles must not be hardcoded in Java tests.
+
+[job.title.patterns]
+(?iu)\balpha-qa\b
+(?iu)\bbeta tester\b
+
+[stack.keywords]
+Java
+Playwright
+
+[career.link.hints]
+career
+jobs
+
+[standard.career.paths]
+/careers
+
+[vacancy.url.hints]
+vacanc
+/job
+
+[excluded.path.segments]
+/services/
+/blog/
+
+[automation.markers]
+aqa
+automation
+
+[allowed.career.hosts]
+greenhouse.io
+hh.ru
+
+[priority.labels]
+high=HIGH_PRIORITY (Java)
+general=GENERAL_QA

@@ -13,14 +13,15 @@ public final class Main {
 
     public static void main(String[] args) {
         log.info("PVT QA vacancy finder started");
-        AppConfig appConfig = AppConfig.load();
-        boolean runOnce = Arrays.asList(args).contains("--once");
-
         try {
+            AppConfig appConfig = AppConfig.load();
+            boolean runOnce = Arrays.asList(args).contains("--once");
+            VacancyRunService runService = AppComponents.createRunService(appConfig);
+
             if (appConfig.isSchedulerEnabled() && !runOnce) {
-                new JobScheduler(appConfig).start();
+                new JobScheduler(runService, appConfig.getSchedulerIntervalDays()).start();
             } else {
-                new VacancyRunService(appConfig).runOnce();
+                runService.runOnce();
             }
         } catch (Exception e) {
             log.error("Fatal error: {}", e.getMessage(), e);

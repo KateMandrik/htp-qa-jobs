@@ -1,9 +1,8 @@
 package by.park.vacancy.park;
 
 import by.park.vacancy.config.ScraperConfig;
-import by.park.vacancy.http.HttpFetcher;
+import by.park.vacancy.http.PageFetcher;
 import by.park.vacancy.model.Company;
-import org.jsoup.Connection;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
 import org.slf4j.Logger;
@@ -21,10 +20,23 @@ public final class ParkByScraper {
 
     private static final Logger log = LoggerFactory.getLogger(ParkByScraper.class);
 
-    private final int maxCatalogPages;
+    private static final Map<String, String> CATALOG_FORM = Map.of(
+            "search", "Y",
+            "IS_AJAX", "Y",
+            "q", "",
+            "STAFF", "",
+            "UNP", "",
+            "first", "",
+            "EXPER", "",
+            "SFERA", ""
+    );
 
-    public ParkByScraper(int maxCatalogPages) {
+    private final int maxCatalogPages;
+    private final PageFetcher pageFetcher;
+
+    public ParkByScraper(int maxCatalogPages, PageFetcher pageFetcher) {
         this.maxCatalogPages = maxCatalogPages;
+        this.pageFetcher = pageFetcher;
     }
 
     public List<Company> scrapeResidents() throws IOException {
@@ -35,7 +47,7 @@ public final class ParkByScraper {
         while (nextUrl != null) {
             page++;
             log.info("Loading park.by residents page {}", page);
-            Document doc = fetchCatalogPage(nextUrl);
+            Document doc = pageFetcher.postForm(nextUrl, CATALOG_FORM);
             parseCatalogPage(doc, stubs);
             Element next = doc.selectFirst(ScraperConfig.PARK_NEXT_PAGE);
             if (next == null) {
@@ -65,21 +77,6 @@ public final class ParkByScraper {
         return companies;
     }
 
-    private Document fetchCatalogPage(String url) throws IOException {
-        Connection connection = HttpFetcher.connect(url)
-                .method(Connection.Method.POST)
-                .data("search", "Y")
-                .data("IS_AJAX", "Y")
-                .data("q", "")
-                .data("STAFF", "")
-                .data("UNP", "")
-                .data("first", "")
-                .data("EXPER", "")
-                .data("SFERA", "");
-
-        return connection.post();
-    }
-
     private void parseCatalogPage(Document doc, Map<String, CompanyStub> stubs) {
         for (Element card : doc.select(ScraperConfig.PARK_RESIDENT_CARD)) {
             Element title = card.selectFirst(ScraperConfig.PARK_COMPANY_NAME);
@@ -97,7 +94,7 @@ public final class ParkByScraper {
     }
 
     private String fetchWebsiteFromProfile(String profileUrl) throws IOException {
-        Document doc = HttpFetcher.get(profileUrl);
+        Document doc = pageFetcher.get(profileUrl);
         for (Element item : doc.select(ScraperConfig.PARK_INFO_ITEM)) {
             Element titleEl = item.selectFirst(ScraperConfig.PARK_INFO_TITLE);
             if (titleEl == null) {
