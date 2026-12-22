@@ -1,9 +1,6 @@
 name: Weekday vacancy scan
 
 on:
-  schedule:
-    # 11:00 Europe/Minsk (UTC+3) on weekdays = 08:00 UTC Mon-Fri
-    - cron: "0 8 * * 1-5"
   workflow_dispatch:
 
 permissions:
