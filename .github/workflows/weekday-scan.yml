@@ -1,6 +1,9 @@
 name: Weekday vacancy scan
 
 on:
+  schedule:
+    # 11:00 Europe/Minsk (UTC+3) = 08:00 UTC. Sunday run refreshes the full PVT career crawl.
+    - cron: "0 8 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -31,14 +34,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: java -jar target/qa-vacancy-finder-1.0.0.jar --once
 
-      - name: Commit updated vacancy CSV
+      - name: Commit updated vacancy history
         run: |
-          if git diff --quiet -- found_vacancies.csv; then
-            echo "No CSV changes"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add found_vacancies.csv
-          git commit --trailer "Co-authored-by: Grok Build <cursoragent@cursor.com>" -m "chore: update found_vacancies.csv after weekday scan"
+          git add found_vacancies.csv posted_vacancies.json pvt_residents_cache.json active_pvt_career_urls.json pvt_companies_cache.json
+          if git diff --cached --quiet; then
+            echo "No history changes"
+            exit 0
+          fi
+          git commit --trailer "Co-authored-by: Grok Build <cursoragent@cursor.com>" -m "chore: update vacancy history after weekday scan"
           git push
