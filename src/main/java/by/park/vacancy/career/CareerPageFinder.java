@@ -9,6 +9,7 @@ import org.slf4j.LoggerFactory;
 
 import java.net.URI;
 import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 import java.util.regex.Matcher;
@@ -51,6 +52,37 @@ public final class CareerPageFinder {
             }
             if (pageFetcher.status(candidate) == 200) {
                 urls.add(candidate);
+            }
+        }
+        return urls;
+    }
+
+    /**
+     * Fast career discovery for the weekly PVT crawl: homepage links plus a few standard paths.
+     */
+    public Set<String> findCareerPagesFast(String website) {
+        Set<String> urls = new LinkedHashSet<>();
+        String normalizedBase = normalizeBaseUrl(website);
+        if (normalizedBase == null) {
+            return urls;
+        }
+        try {
+            Document home = pageFetcher.get(normalizedBase);
+            collectCareerLinks(home, normalizedBase, urls);
+        } catch (Exception e) {
+            log.debug("Could not load homepage {}: {}", normalizedBase, e.getMessage());
+        }
+        if (!urls.isEmpty()) {
+            return urls;
+        }
+        for (String path : List.of("/careers", "/career", "/jobs", "/vacancies")) {
+            String candidate = joinUrl(normalizedBase, path);
+            try {
+                pageFetcher.get(candidate);
+                urls.add(candidate);
+                break;
+            } catch (Exception ignored) {
+                // try the next standard path
             }
         }
         return urls;

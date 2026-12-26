@@ -1,11 +1,8 @@
 package by.park.vacancy.notify;
 
 import by.park.vacancy.config.AppConfig;
-import by.park.vacancy.config.SearchFilters;
 import by.park.vacancy.model.VacancyResult;
-import by.park.vacancy.support.FixtureLoader;
 import by.park.vacancy.support.RecordingTelegramClient;
-import by.park.vacancy.vacancy.AutomationDetector;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -18,49 +15,45 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class TelegramNotifierTest {
 
     @Test
-    void publishesAllVacanciesAndHighlightsNewAndAutomation() throws Exception {
+    void publishesTwoLevelDigestAndEscapesHtml() {
         RecordingTelegramClient client = new RecordingTelegramClient();
-        TelegramNotifier notifier = notifier(client);
+        TelegramNotifier notifier = new TelegramNotifier(telegramConfig(), client);
 
-        VacancyResult freshManual = vacancy("A&B <QA>", "Alpha-QA", true);
-        VacancyResult oldAutomation = vacancy("Old Co", "AQA automation", false);
+        VacancyResult freshManual = vacancy("A&B <QA>", "Alpha-QA", true, true);
+        VacancyResult oldAutomation = vacancy("Old Co", "AQA automation", false, false);
 
         assertTrue(notifier.notifyNewVacancies(List.of(freshManual, oldAutomation)));
-        assertEquals(1, client.sent().size());
-        String payload = client.sent().get(0);
-        assertTrue(payload.contains("A&amp;B &lt;QA&gt;"));
-        assertTrue(payload.contains("Old Co"));
-        assertTrue(payload.contains("NEW"));
-        assertTrue(payload.contains("AQA"));
-        assertTrue(payload.contains("🔥"));
+        assertEquals(2, client.sent().size());
+        assertEquals(1, client.edited().size());
+        String card = client.sent().get(1);
+        assertTrue(card.contains("A&amp;B &lt;QA&gt;"));
+        assertTrue(card.contains("ПВТ"));
+        assertFalse(card.contains("🇧🇾"));
+        assertFalse(card.contains("Приоритет"));
+        assertTrue(client.edited().get(0).contains("https://t.me/channel/"));
     }
 
     @Test
-    void reportsFailureWhenClientCannotDeliver() throws Exception {
+    void reportsFailureWhenClientCannotDeliver() {
         RecordingTelegramClient client = new RecordingTelegramClient();
         client.failNext();
-        TelegramNotifier notifier = notifier(client);
-        assertFalse(notifier.notifyNewVacancies(List.of(vacancy("Acme", "Alpha-QA", true))));
+        TelegramNotifier notifier = new TelegramNotifier(telegramConfig(), client);
+        assertFalse(notifier.notifyNewVacancies(List.of(vacancy("Acme", "Alpha-QA", true, false))));
     }
 
     @Test
-    void skipsSendWhenNothingIsNew() throws Exception {
+    void skipsSendWhenNothingIsNew() {
         RecordingTelegramClient client = new RecordingTelegramClient();
-        TelegramNotifier notifier = notifier(client);
-        assertTrue(notifier.notifyNewVacancies(List.of(vacancy("Acme", "Alpha-QA", false))));
+        TelegramNotifier notifier = new TelegramNotifier(telegramConfig(), client);
+        assertTrue(notifier.notifyNewVacancies(List.of(vacancy("Acme", "Alpha-QA", false, false))));
         assertTrue(client.sent().isEmpty());
-    }
-
-    private static TelegramNotifier notifier(RecordingTelegramClient client) throws Exception {
-        SearchFilters filters = FixtureLoader.filters("filters/test-search-filters.txt");
-        return new TelegramNotifier(telegramConfig(), client, new AutomationDetector(filters));
     }
 
     private static AppConfig telegramConfig() {
         return new AppConfig(0, true, "test-token-value", "@channel", false, 3, "");
     }
 
-    private static VacancyResult vacancy(String company, String title, boolean isNew) {
+    private static VacancyResult vacancy(String company, String title, boolean isNew, boolean pvt) {
         return new VacancyResult(
                 company,
                 "https://acme.example/",
@@ -70,6 +63,6 @@ class TelegramNotifierTest {
                 "GENERAL_QA",
                 Set.of(title),
                 isNew
-        );
+        ).withPvtResident(pvt);
     }
 }

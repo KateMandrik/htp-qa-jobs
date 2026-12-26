@@ -39,6 +39,53 @@ public final class CsvExporter {
                 .collect(Collectors.toList());
     }
 
+    public List<VacancyResult> mergeWithExisting(Path csvPath, List<VacancyResult> fresh) {
+        List<VacancyResult> merged = new java.util.ArrayList<>();
+        java.util.Set<String> seen = new java.util.HashSet<>();
+        if (csvPath != null && Files.isRegularFile(csvPath)) {
+            try (Reader reader = openSkippingBom(csvPath)) {
+                CSVParser parser = CSVFormat.DEFAULT.builder()
+                        .setHeader()
+                        .setSkipHeaderRecord(true)
+                        .build()
+                        .parse(reader);
+                for (CSVRecord record : parser) {
+                    String company = value(record, "Company Name");
+                    String vacancyUrl = value(record, "Vacancy URL");
+                    if (vacancyUrl.isEmpty()) {
+                        vacancyUrl = value(record, "Career Page URL");
+                    }
+                    String jobTitle = value(record, "Job Title");
+                    if (company.isEmpty() || vacancyUrl.isEmpty()) {
+                        continue;
+                    }
+                    VacancyResult row = new VacancyResult(
+                            company,
+                            value(record, "Website"),
+                            value(record, "Career Page URL"),
+                            jobTitle,
+                            vacancyUrl,
+                            value(record, "Priority"),
+                            java.util.Set.of()
+                    );
+                    if (seen.add(row.identityKey())) {
+                        merged.add(row);
+                    }
+                }
+            } catch (Exception e) {
+                log.warn("Could not merge existing CSV: {}", e.getMessage());
+            }
+        }
+        if (fresh != null) {
+            for (VacancyResult row : fresh) {
+                if (row != null && seen.add(row.identityKey())) {
+                    merged.add(row);
+                }
+            }
+        }
+        return merged;
+    }
+
     public void write(Path csvPath, List<VacancyResult> results) throws IOException {
         Path parent = csvPath.getParent();
         if (parent != null) {

@@ -1,0 +1,4224 @@
+{
+  "updatedAt" : "2026-12-26T14:19:05.652288Z",
+  "companies" : [ {
+    "name" : "1774 Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/envey/"
+  }, {
+    "name" : "1М Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/1m-solyushens/"
+  }, {
+    "name" : "1С-Битрикс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/1s-bitriks/"
+  }, {
+    "name" : "4Логист",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/4logist/"
+  }, {
+    "name" : "А2 Консалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/a2-konsalting/"
+  }, {
+    "name" : "А3Клауд Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/a3klaud-solyushens/"
+  }, {
+    "name" : "АбесТрейд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/abestreyd/"
+  }, {
+    "name" : "АбиронЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vibend/"
+  }, {
+    "name" : "АБФ Программинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/abf-programming/"
+  }, {
+    "name" : "Авалонч Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/avalonch-soft/"
+  }, {
+    "name" : "АВЕСT",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/avest/"
+  }, {
+    "name" : "Авидакэ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/avidake/"
+  }, {
+    "name" : "Авилуна",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aviluna/"
+  }, {
+    "name" : "Аврора ТехЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/avrora-tekhlab/"
+  }, {
+    "name" : "Автоклассифайд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/avtoklassifayd/"
+  }, {
+    "name" : "Агентство Пирус",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/agentstvo-pirus/"
+  }, {
+    "name" : "Агентство цифровой трансформации",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/agentstvo-servisizatsii-i-reinzhiniringa/"
+  }, {
+    "name" : "АГМ Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/agm-soft/"
+  }, {
+    "name" : "АдатаСофтваре РД",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/adatasoftvare-rd/"
+  }, {
+    "name" : "АДВЕРТАЙЗ-ПРО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/advertise-pro/"
+  }, {
+    "name" : "Аджайли",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/adzhayli/"
+  }, {
+    "name" : "Адмитад",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/admitad/"
+  }, {
+    "name" : "Азати",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/azati/"
+  }, {
+    "name" : "Азбука управления",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/azbuka-upravleniya/"
+  }, {
+    "name" : "АИ Софтваре",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ai-softvare/"
+  }, {
+    "name" : "Аиском",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aiskom/"
+  }, {
+    "name" : "Ай Ди Эй Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ay-di-ey-tehnolodjis/"
+  }, {
+    "name" : "АЙ ПЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ay-pey/"
+  }, {
+    "name" : "АЙ ТИ ФИН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ay-ti-fin/"
+  }, {
+    "name" : "Ай Трэйл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ay-treyl/"
+  }, {
+    "name" : "АйБиЭй АйТи Парк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iba-it-park/"
+  }, {
+    "name" : "АйГеймТех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/igametech/"
+  }, {
+    "name" : "АйДиТи Текнолоджиз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayditi-teknolodjiz/"
+  }, {
+    "name" : "АйДиЭф Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aydief-tehnolodji/"
+  }, {
+    "name" : "Айдолон",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aydolon/"
+  }, {
+    "name" : "АйконГеймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aykongeyms/"
+  }, {
+    "name" : "Айконтекст",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/konsalt-media-plyus/"
+  }, {
+    "name" : "Аймедиа24",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aymedia24/"
+  }, {
+    "name" : "Айок",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayok/"
+  }, {
+    "name" : "АйПиПлам",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aypiplam/"
+  }, {
+    "name" : "АйрисДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/krokusapps/"
+  }, {
+    "name" : "АйСиЭс Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aysies-bel/"
+  }, {
+    "name" : "Айтакко",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytakko/"
+  }, {
+    "name" : "Айти Бэнд Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayti-bend-sistems/"
+  }, {
+    "name" : "Айти Проф Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayti-prof-grupp/"
+  }, {
+    "name" : "АйТи Синерджи Альянс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayti-sinerdzhi-alyans/"
+  }, {
+    "name" : "АйтиБайт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ITByte/"
+  }, {
+    "name" : "Айтизубр",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytizubr/"
+  }, {
+    "name" : "Айтилект",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytilekt/"
+  }, {
+    "name" : "Айтиминт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytimint/"
+  }, {
+    "name" : "АйтиРекс Групп Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytireks-grupp-bel/"
+  }, {
+    "name" : "АйТиСаппортМи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytisapportmi/"
+  }, {
+    "name" : "АйТиСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytisoft/"
+  }, {
+    "name" : "АйТиФарма",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytifarma/"
+  }, {
+    "name" : "АйТиЭй Эволюшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aytiey-evolyushn/"
+  }, {
+    "name" : "Айфортекс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayforteks/"
+  }, {
+    "name" : "АйФьючер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayfyucher/"
+  }, {
+    "name" : "АЙФЭЛЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayfell/"
+  }, {
+    "name" : "АйЧусБест",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aychusbest/"
+  }, {
+    "name" : "АЙЭМЛЭБ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ayemleb/"
+  }, {
+    "name" : "Академ и К",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/akadem-i-k/"
+  }, {
+    "name" : "АКВАР-СИСТЕМ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/akvar-sistem/"
+  }, {
+    "name" : "Аквизишн моби",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/akvizishn-mobi/"
+  }, {
+    "name" : "АКДев Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/akdev-grupp/"
+  }, {
+    "name" : "АКОВА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/akova/"
+  }, {
+    "name" : "Аксамит Консалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aksamit-konsalting/"
+  }, {
+    "name" : "АксамИТ Мобайл Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aksamit-mobayl-solyushns/"
+  }, {
+    "name" : "Аксиом Коннэктэд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aksiom-konnekted/"
+  }, {
+    "name" : "Аксиопея Консалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aksiopeya-konsalting/"
+  }, {
+    "name" : "Аксис Кор Тех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/axis-core-tech/"
+  }, {
+    "name" : "АКСОНИМ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/AXONIM/"
+  }, {
+    "name" : "Аксора Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aksora-soft/"
+  }, {
+    "name" : "АкссонСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/akssonsoft/"
+  }, {
+    "name" : "Актив АйТи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aktiv-ayti/"
+  }, {
+    "name" : "Активные Системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aktivnye-sistemy/"
+  }, {
+    "name" : "Активные технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aktivnye-tehnologii/"
+  }, {
+    "name" : "АктиТехСервис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aktitekhservis/"
+  }, {
+    "name" : "АлвеСофт Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alvesoft-solyushens/"
+  }, {
+    "name" : "АлгоБрейнз Сольюшнз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/algobreynz-solyushnz/"
+  }, {
+    "name" : "АлгоФьюжн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/algofyuzhn/"
+  }, {
+    "name" : "Алловер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/allover/"
+  }, {
+    "name" : "Алотек Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alotek-bel/"
+  }, {
+    "name" : "Альверден",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alveren/"
+  }, {
+    "name" : "Альгимед Техно",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/algimed-tekhno/"
+  }, {
+    "name" : "АльпариГрупп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alparigrupp/"
+  }, {
+    "name" : "Альстарк Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alstark-grupp/"
+  }, {
+    "name" : "Альтвольф софтваре",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/altvolf-softare/"
+  }, {
+    "name" : "Альтернативные технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alternativnye-tehnologii/"
+  }, {
+    "name" : "Альтерпэй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alterpay/"
+  }, {
+    "name" : "АльтМани",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/altmoney/"
+  }, {
+    "name" : "Альфа Аналитика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alfa-analitika/"
+  }, {
+    "name" : "Альфа Орион",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alfa-orion/"
+  }, {
+    "name" : "Альфадата",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alfadata/"
+  }, {
+    "name" : "АлюсофтБел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/alyusoftbel/"
+  }, {
+    "name" : "Амариллис Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/amarillis-solyushns/"
+  }, {
+    "name" : "АмДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/amdev/"
+  }, {
+    "name" : "АМИС-АйТи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/amis-ayti/"
+  }, {
+    "name" : "АМПЕРСАНТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ampersant/"
+  }, {
+    "name" : "Аналитиум Бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/analitium-bay/"
+  }, {
+    "name" : "АндерсенБел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/andersenbel/"
+  }, {
+    "name" : "АНС технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ans-tekhnolodzhis/"
+  }, {
+    "name" : "АнтЮнити",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/antyuniti/"
+  }, {
+    "name" : "АПМ2 Студио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/apm2-studio/"
+  }, {
+    "name" : "Апп продакшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/appprodakshn/"
+  }, {
+    "name" : "Апп Сэнсэй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/app-sensey/"
+  }, {
+    "name" : "Апплойд Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/almus-media-bay/"
+  }, {
+    "name" : "Апро Интеллект",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/apro-intellekt/"
+  }, {
+    "name" : "АпфорСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/apforsoft/"
+  }, {
+    "name" : "Ара Софт Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ara-soft-grupp/"
+  }, {
+    "name" : "Аристек Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aristek-sistems/"
+  }, {
+    "name" : "Армада Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/armada-soft/"
+  }, {
+    "name" : "АРМОСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/armosoft/"
+  }, {
+    "name" : "АрПиЭс Тек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/arpies-tek/"
+  }, {
+    "name" : "АртБиоТех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/artbiotekh/"
+  }, {
+    "name" : "АРТВОРКАДО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/artvorkado/"
+  }, {
+    "name" : "Артезио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/artezio/"
+  }, {
+    "name" : "АртисМедиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/artismedia/"
+  }, {
+    "name" : "Артокон",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/artokon/"
+  }, {
+    "name" : "Артокс Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/artoks-lab/"
+  }, {
+    "name" : "АрхСтройКонсалт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/arkhstroykonsalt/"
+  }, {
+    "name" : "АСД Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/asd-labs/"
+  }, {
+    "name" : "Асист-лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/asist-lab/"
+  }, {
+    "name" : "Астерсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/astersoft/"
+  }, {
+    "name" : "Астерус",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/asterus/"
+  }, {
+    "name" : "Астон Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aston-soft/"
+  }, {
+    "name" : "Астра Брокер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/astra-broker/"
+  }, {
+    "name" : "АТЗ Софтворкс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/atz-softvorks/"
+  }, {
+    "name" : "Атлантконсалтсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/atlantkonsaltsoft/"
+  }, {
+    "name" : "Атлас Акме",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/atlas-acme/"
+  }, {
+    "name" : "Атмсистем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/atmsistem/"
+  }, {
+    "name" : "Атомикус",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/atomikus/"
+  }, {
+    "name" : "АТОН Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/aton-injirniring/"
+  }, {
+    "name" : "АФРАНС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/afrans/"
+  }, {
+    "name" : "Б Софт Лаборатория",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/b-soft-laboratoriya/"
+  }, {
+    "name" : "Б1 Диджитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ernst-end-yang-didjital/"
+  }, {
+    "name" : "БадРобот",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/badrobot/"
+  }, {
+    "name" : "Базовый проект",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bazovyy-proekt/"
+  }, {
+    "name" : "Байлекс Малтимедиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bayleks-maltimedia/"
+  }, {
+    "name" : "Байпасс Фактори",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/baypass-faktori/"
+  }, {
+    "name" : "Байрил",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bayril/"
+  }, {
+    "name" : "Байскилз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bayskilz/"
+  }, {
+    "name" : "Байт протект",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bayt-protekt/"
+  }, {
+    "name" : "БайТехСолюшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/baytehsolyushn/"
+  }, {
+    "name" : "БАЙТИС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/baytis/"
+  }, {
+    "name" : "Бануба Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/banuba-development/"
+  }, {
+    "name" : "БД Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bd-tehnologii/"
+  }, {
+    "name" : "Бел-Битфайндер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bel-bitfaynder/"
+  }, {
+    "name" : "БелАбат",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belabat/"
+  }, {
+    "name" : "Беладев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/beladev/"
+  }, {
+    "name" : "БелБиАйГрупп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belbiaygrupp/"
+  }, {
+    "name" : "Белинфосек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belinfosek/"
+  }, {
+    "name" : "Белитсофт Интернешнл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belitsoft-interneshnl/"
+  }, {
+    "name" : "Белкапэй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belkapey/"
+  }, {
+    "name" : "БЕЛКОРПСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belkorpsoft/"
+  }, {
+    "name" : "БелкрайТуризм",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belkrayturizm/"
+  }, {
+    "name" : "БелСимТех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belsimtekh/"
+  }, {
+    "name" : "Белспецкомплект",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belspetskomplekt/"
+  }, {
+    "name" : "БЕЛФИН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belfin/"
+  }, {
+    "name" : "БелХард АИПСИН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belkhard-aipsin/"
+  }, {
+    "name" : "БелХард Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belhard-development/"
+  }, {
+    "name" : "БелХард ПерсонЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belkhard-personlab/"
+  }, {
+    "name" : "БелХард Программинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/belkhard-programming/"
+  }, {
+    "name" : "БестАйти",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bestayti/"
+  }, {
+    "name" : "Би Эйч Ви Тэк Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bi-eych-vi-tek-development/"
+  }, {
+    "name" : "БИ-ЛОДЖИК",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bi-lodjik/"
+  }, {
+    "name" : "Биайкласт солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/biayklast-solyushns/"
+  }, {
+    "name" : "БИВИАР Партнерс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/biviar-partners/"
+  }, {
+    "name" : "Биггико",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/biggiko/"
+  }, {
+    "name" : "БигСайтГрупп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bigsaytgrupp/"
+  }, {
+    "name" : "Бидмартс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bidmarts/"
+  }, {
+    "name" : "Бизнес Солюшинс Лаб Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/biznes-solyushins-lab-bel/"
+  }, {
+    "name" : "БизнесПрограммы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/biznesprogrammy/"
+  }, {
+    "name" : "БИЗОНИКС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bizoniks/"
+  }, {
+    "name" : "БимТехБел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bimtechbel/"
+  }, {
+    "name" : "БИСМАРТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bismart/"
+  }, {
+    "name" : "БЛД Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bld-soft/"
+  }, {
+    "name" : "Блиц Вектор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/blits-vektor/"
+  }, {
+    "name" : "БлицФинанс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/blitsfinans/"
+  }, {
+    "name" : "Блокчейн Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/blokcheyn-labs/"
+  }, {
+    "name" : "Блэк Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/blek-solyushens/"
+  }, {
+    "name" : "БМРЦ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bmrc/"
+  }, {
+    "name" : "БонумСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/boner/"
+  }, {
+    "name" : "Бонускарт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bonuskart/"
+  }, {
+    "name" : "Бонусторг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bonustorg/"
+  }, {
+    "name" : "Боровой Студио Ворлдвайд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/borovoy-studio-vorldvayd/"
+  }, {
+    "name" : "Брааво Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/braavo-development/"
+  }, {
+    "name" : "Брайт Солюшенз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/brayt-solyushenz/"
+  }, {
+    "name" : "Брайтум",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/braytum/"
+  }, {
+    "name" : "Брид Шоу",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/breed-show/"
+  }, {
+    "name" : "Бримит",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/brimit/"
+  }, {
+    "name" : "Будущее технологий",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/budushchee-tekhnologiy/"
+  }, {
+    "name" : "Бусел Капитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/busel-kapital/"
+  }, {
+    "name" : "Бутератос Геймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/buteratos-geyms/"
+  }, {
+    "name" : "Бухгалтерские программы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bukhgalterskie-programmy/"
+  }, {
+    "name" : "Бэлл Интегратор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bell-integrator/"
+  }, {
+    "name" : "Ваведа Геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vaveda-geymz/"
+  }, {
+    "name" : "ВАДЭЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vadel/"
+  }, {
+    "name" : "Вайбер Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vayber-media/"
+  }, {
+    "name" : "ВайдВью Геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vaydvyu-geymz/"
+  }, {
+    "name" : "Вайден",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vayden/"
+  }, {
+    "name" : "ВайзорГеймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vayzorgeymz/"
+  }, {
+    "name" : "Вайлд Вей",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vayld-vey/"
+  }, {
+    "name" : "Ваймикс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vaymiks/"
+  }, {
+    "name" : "Вайплей Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vaypley-media/"
+  }, {
+    "name" : "Вайс ЭйАй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vays-eyay/"
+  }, {
+    "name" : "ВайсВеб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vaysveb/"
+  }, {
+    "name" : "Валлинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/valling/"
+  }, {
+    "name" : "Валун Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/valun-soft/"
+  }, {
+    "name" : "Вандэфул Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vandeful-media/"
+  }, {
+    "name" : "ВАСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vasoft/"
+  }, {
+    "name" : "Ваумэйкинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vaumeyking/"
+  }, {
+    "name" : "ВДЦЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vdcl/"
+  }, {
+    "name" : "Веб ВИКИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/veb-viki/"
+  }, {
+    "name" : "Веб Маркетинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/veb-marketing/"
+  }, {
+    "name" : "ВЕБ ПЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/veb-pey/"
+  }, {
+    "name" : "ВЕБ-КИБЕРНЕТИКА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/web-cybernetics/"
+  }, {
+    "name" : "Вебби Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vebbi-tekhnolodzhis/"
+  }, {
+    "name" : "ВебДинамик",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/webdynamic/"
+  }, {
+    "name" : "ВебиКо",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vebiko/"
+  }, {
+    "name" : "ВебКет",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vebket/"
+  }, {
+    "name" : "ВебСити",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/webcity/"
+  }, {
+    "name" : "Ведекстим",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vedekstim/"
+  }, {
+    "name" : "ВЕЛМИ-СМАРТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/velmi-smart/"
+  }, {
+    "name" : "Велоцеаппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/velotseapps/"
+  }, {
+    "name" : "Вертик Консалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vertik-konsalting/"
+  }, {
+    "name" : "Виавора Консалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/viavora-konsalting/"
+  }, {
+    "name" : "ВиБрокер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vibroker/"
+  }, {
+    "name" : "Вивагеймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vivagames/"
+  }, {
+    "name" : "ВигбоЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vigbolab/"
+  }, {
+    "name" : "Визарт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vizart/"
+  }, {
+    "name" : "Визуатика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vizuatika/"
+  }, {
+    "name" : "Визутех Плейтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vizuteh-pleyting/"
+  }, {
+    "name" : "Визутех Систем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vizuteh-sistem/"
+  }, {
+    "name" : "Вимэйд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vimeyd/"
+  }, {
+    "name" : "ВиПиАй Девелопмент Центр",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vipiay-development-centr/"
+  }, {
+    "name" : "ВирусБлокАда",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/virusblokada/"
+  }, {
+    "name" : "Вистегра",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vistegra/"
+  }, {
+    "name" : "Витаем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vitaem/"
+  }, {
+    "name" : "ВитАй Ворлд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vitai-world/"
+  }, {
+    "name" : "ВК Решения",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vk-resheniya/"
+  }, {
+    "name" : "ВНП Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vnp-bel/"
+  }, {
+    "name" : "Водород",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vadarod/"
+  }, {
+    "name" : "Возим софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vozim-soft/"
+  }, {
+    "name" : "ВойсТек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/voice-tech/"
+  }, {
+    "name" : "Воннаплэй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vonnapley/"
+  }, {
+    "name" : "ВФБ Групп-Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vfb-grupp-soft/"
+  }, {
+    "name" : "ВЭБ Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/veb-tehnologii/"
+  }, {
+    "name" : "Вэльюсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/velyusoft/"
+  }, {
+    "name" : "Гамбино",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gambino/"
+  }, {
+    "name" : "Гарни Аппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/garni-apps/"
+  }, {
+    "name" : "ГБСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gbsoft/"
+  }, {
+    "name" : "Гейм Стрим",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/geym-strim/"
+  }, {
+    "name" : "Геймвин",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/geymvin/"
+  }, {
+    "name" : "ГеймМод",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/geymmod/"
+  }, {
+    "name" : "Гетклин",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/getklin/"
+  }, {
+    "name" : "Гипернова",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gipernova/"
+  }, {
+    "name" : "Глазэкс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/glazeks/"
+  }, {
+    "name" : "Глобант Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/globant-bel/"
+  }, {
+    "name" : "Глобо-Центр",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/globo-tsentr/"
+  }, {
+    "name" : "ГлоуБайт Разработка",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gloubayt-razrabotka/"
+  }, {
+    "name" : "Гмартикун",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gmartikun/"
+  }, {
+    "name" : "Гризли Диджитал Компани",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/grizli-didzhital-kompani/"
+  }, {
+    "name" : "Грин АйТи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/grin-ayti/"
+  }, {
+    "name" : "ГРЫМАЛА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/grymala/"
+  }, {
+    "name" : "ГудСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gudsoft/"
+  }, {
+    "name" : "Гули ГЕЙМЗ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/guli-geymz/"
+  }, {
+    "name" : "Гульни Геймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gulni-geyms/"
+  }, {
+    "name" : "Гуткин Д.Ю.",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/gutkin-dmitriy-yurevich/"
+  }, {
+    "name" : "Д энд И сервис групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/d-end-i-servis-grupp/"
+  }, {
+    "name" : "Дана Нетворкс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dana-netvorks/"
+  }, {
+    "name" : "ДАРАСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/darasoft/"
+  }, {
+    "name" : "Дата деливери",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/data-deliveri/"
+  }, {
+    "name" : "Дата процессинг компания",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/data-protsessing-kompaniya/"
+  }, {
+    "name" : "ДАТАФАСТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/datafast/"
+  }, {
+    "name" : "Дашбукет Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dashbuket-development/"
+  }, {
+    "name" : "ДВИНН Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dvinn-development/"
+  }, {
+    "name" : "Дев Топ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dev-top/"
+  }, {
+    "name" : "Девелопмент Фэмили",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/development-femili/"
+  }, {
+    "name" : "Девинчес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devinches/"
+  }, {
+    "name" : "ДЕВКРАФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devkraft/"
+  }, {
+    "name" : "Девсайнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devsayns/"
+  }, {
+    "name" : "ДевСпаркКлаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devsparkklab/"
+  }, {
+    "name" : "ДЕВСТРИМ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devstrim/"
+  }, {
+    "name" : "Девхаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devhab/"
+  }, {
+    "name" : "ДЕВХЭД",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devhed/"
+  }, {
+    "name" : "Делай Дело",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/delay-delo/"
+  }, {
+    "name" : "Делвик",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/delvik/"
+  }, {
+    "name" : "Деливери софтвеа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/DelivioSoftware/"
+  }, {
+    "name" : "Делософт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/delosoft/"
+  }, {
+    "name" : "Дерив БАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/deriv-bay/"
+  }, {
+    "name" : "Дефи Прометей",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/defi-prometheus/"
+  }, {
+    "name" : "ДжазТим РнД",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/djaztim-rnd/"
+  }, {
+    "name" : "Дженерал Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/djeneral-soft/"
+  }, {
+    "name" : "Джи-Пи Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dji-pi-solyushns/"
+  }, {
+    "name" : "ДжэйВиЭл Корпорэйшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/djeyviel-korporeyshn/"
+  }, {
+    "name" : "Дзеньги",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dzengi/"
+  }, {
+    "name" : "ДЗЭНСОФТ СОЛЮШЕН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dzensoft-solyushen/"
+  }, {
+    "name" : "ДиваСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/divasoft/"
+  }, {
+    "name" : "Дигитеум",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/digiteum/"
+  }, {
+    "name" : "Диджитал Дрим",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lunas/"
+  }, {
+    "name" : "Диджитал Лайт Студио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/didzhital-layt-studio/"
+  }, {
+    "name" : "Диджитал Мастерс Инк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/didzhital-masters-ink/"
+  }, {
+    "name" : "Диджитал Трансформэйшн Эдженси",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/didzhital-transformeyshn-edzhensi/"
+  }, {
+    "name" : "Диджитал Три Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/digital-tree-engineering/"
+  }, {
+    "name" : "Диджитал Шеф Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/didzhital-shef-tekhnologii/"
+  }, {
+    "name" : "Диджитализм",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/didjitalizm/"
+  }, {
+    "name" : "ДижиТек7",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dijitek7/"
+  }, {
+    "name" : "Дизель Паппет",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dizel-pappet/"
+  }, {
+    "name" : "Диззэйнтим",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dizzeyntim/"
+  }, {
+    "name" : "Динево Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dinevo-soft/"
+  }, {
+    "name" : "Диннерсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dinnersoft/"
+  }, {
+    "name" : "ДиСтудиа57",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/distudia57/"
+  }, {
+    "name" : "ДЛТекст",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dltekst/"
+  }, {
+    "name" : "Докфлоу Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dokflou-bel/"
+  }, {
+    "name" : "ДПО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/data-prayvasi-ofis/"
+  }, {
+    "name" : "ДрайвИТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/drayvit/"
+  }, {
+    "name" : "Дримтим Аппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/drimtim-apps/"
+  }, {
+    "name" : "Дримтим Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/drimtim-development/"
+  }, {
+    "name" : "ДРТ Диджитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/deloyt-didzhital/"
+  }, {
+    "name" : "Дуал Лаб Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dual-lab-bel/"
+  }, {
+    "name" : "ДФС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dfs/"
+  }, {
+    "name" : "ДэвсГруп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devsgrup/"
+  }, {
+    "name" : "ДэвТим-Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/devtim-grupp/"
+  }, {
+    "name" : "ДЭМСОЛС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/demsols/"
+  }, {
+    "name" : "Е-Вижн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/e-vijn/"
+  }, {
+    "name" : "Е-Инженирс БиУай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/e-inzhenirs-biuay/"
+  }, {
+    "name" : "ЕВ Диджитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ev-didzhital/"
+  }, {
+    "name" : "Евразийская процессинговая компания",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/evraziyskaya-processingovaya-kompaniya/"
+  }, {
+    "name" : "Егоров Эдженси",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/egorov-edjensi/"
+  }, {
+    "name" : "Единые Решения",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/edinye-resheniya/"
+  }, {
+    "name" : "Елоуби",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yelowbe/"
+  }, {
+    "name" : "ЕЛП Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elp-inzhiniring/"
+  }, {
+    "name" : "ЕМК Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/emk-soft/"
+  }, {
+    "name" : "ЕРПБЕЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/erpbel/"
+  }, {
+    "name" : "ЕСД Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/esd-solyushns/"
+  }, {
+    "name" : "ЁСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yoursoft/"
+  }, {
+    "name" : "ЖДАН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zhdan/"
+  }, {
+    "name" : "ЗайкаСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zaykasoft/"
+  }, {
+    "name" : "Зе Вью",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ze-vyu/"
+  }, {
+    "name" : "Зеттех Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zetteh-development/"
+  }, {
+    "name" : "ЗефирГлобал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zefirglobal/"
+  }, {
+    "name" : "Знание и здоровье",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/znanie-i-zdorove/"
+  }, {
+    "name" : "ЗУМОС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zumos/"
+  }, {
+    "name" : "ЗЭТПОИНТ АПП",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zetpoint-app/"
+  }, {
+    "name" : "Иcсофт Солюшенз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/issoft-solyushenz/"
+  }, {
+    "name" : "ИАК Текнолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iak-teknolodzhis/"
+  }, {
+    "name" : "ИВА-Гомель-Парк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iva-gomel-park/"
+  }, {
+    "name" : "Ивашин",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ivashin/"
+  }, {
+    "name" : "Игнискор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/igniskor/"
+  }, {
+    "name" : "Игро Тэк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/igro-tek/"
+  }, {
+    "name" : "Игры Затея",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mambu-geyms/"
+  }, {
+    "name" : "Игры Разума Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/igry-razuma-soft/"
+  }, {
+    "name" : "Игсислаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/igsislab/"
+  }, {
+    "name" : "ИдеяСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ideyasoft/"
+  }, {
+    "name" : "Изи Тех Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/izi-tekh-solyushens/"
+  }, {
+    "name" : "Изибрэйн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/izibreyn/"
+  }, {
+    "name" : "Изовак",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/izovak/"
+  }, {
+    "name" : "Изовак ДР",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/izovak-dr/"
+  }, {
+    "name" : "ИИ Техно Парк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ai-techno-park/"
+  }, {
+    "name" : "ИКомЧардж",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ikomchardj/"
+  }, {
+    "name" : "Икс-футурум",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iks-futurum/"
+  }, {
+    "name" : "ИксБи Софтваре",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iksbi-softvare/"
+  }, {
+    "name" : "Иксван",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iksvan/"
+  }, {
+    "name" : "Иксолоджи Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/xologie-bel/"
+  }, {
+    "name" : "ИКСПЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ikspey/"
+  }, {
+    "name" : "ИКСФЬЮЖНХАБ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iksfyuzhnkhab/"
+  }, {
+    "name" : "Илависта Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ilavista-tekhnolodzhis/"
+  }, {
+    "name" : "ИЛАИТА БЕЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ilaita-bel/"
+  }, {
+    "name" : "Имбью Системз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/imbyu-sistemz/"
+  }, {
+    "name" : "Инаиапп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inaiapp/"
+  }, {
+    "name" : "Инватекс Софтвер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/invateks-softver/"
+  }, {
+    "name" : "ИнДев Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/indev-solyushens/"
+  }, {
+    "name" : "Индиго Бантинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/indigo-banting/"
+  }, {
+    "name" : "Инженерия экономических решений",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inzheneriya-ekonomicheskikh-resheniy/"
+  }, {
+    "name" : "Инженерный Центр Ядро",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inzhenernyy-tsentr-yadro/"
+  }, {
+    "name" : "ИнКата Продакт Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inkata-prodakt-development/"
+  }, {
+    "name" : "ИННЕРИКА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/innerika/"
+  }, {
+    "name" : "Инно Тэч",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inno-tech/"
+  }, {
+    "name" : "Инновационная генерация",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/innovatsionnaya-generatsiya/"
+  }, {
+    "name" : "Инновационные Финансовые Стратегии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/innovatsionnye-finansovye-strategii/"
+  }, {
+    "name" : "Инновационный Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/innovacionnyy-soft/"
+  }, {
+    "name" : "ИнноСтафф",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/innostaff/"
+  }, {
+    "name" : "ИнноТех Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/innoteh-solyushns/"
+  }, {
+    "name" : "Инсспринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/insspring/"
+  }, {
+    "name" : "ИНСТЕРРА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/insterra/"
+  }, {
+    "name" : "ИНСТИТУТ ИНФОРМАЦИОННЫХ ТЕХНОЛОГИЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/institut-informatsionnykh-tekhnologiy/"
+  }, {
+    "name" : "Интеграция Дистрибуция Проекты",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/integratsiya-distributsiya-proekty/"
+  }, {
+    "name" : "Интелико Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inteliko-sistems/"
+  }, {
+    "name" : "Интеллектуальные системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/intellektualnye-sistemy/"
+  }, {
+    "name" : "Интер Тек Солюшен",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/inter-tek-solyushen/"
+  }, {
+    "name" : "ИНТЕРМЕХ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/intermeh/"
+  }, {
+    "name" : "ИнтерНаноТехнологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/izovak-tekhnologii/"
+  }, {
+    "name" : "Интетикс Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/intetiks-bel/"
+  }, {
+    "name" : "Интрахеалс М",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/intraheals-m/"
+  }, {
+    "name" : "ИнтэксСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/intekssoft/"
+  }, {
+    "name" : "Инфобрейн Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/infobreyn-bel/"
+  }, {
+    "name" : "Информационные порталы и сервисы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/informacionnye-portaly-i-servisy/"
+  }, {
+    "name" : "Информационный центр Минэкономики",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/informatsionnyy-tsentr-ministerstva-ekonomiki-respubliki-belarus-respubliki-belarus/"
+  }, {
+    "name" : "Инфравизардс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/infravizards/"
+  }, {
+    "name" : "ИНФУБЕРИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/infuberi/"
+  }, {
+    "name" : "Иридесэнт Студио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/iridesent-studio/"
+  }, {
+    "name" : "Исида-Информатика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/isida-informatika/"
+  }, {
+    "name" : "ИТ Центр Компетенций",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/it-tsentr-kompetentsiy/"
+  }, {
+    "name" : "Итач-софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/itach-soft/"
+  }, {
+    "name" : "ИТКлуб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/itklub/"
+  }, {
+    "name" : "ИТМ-БЕЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/itm-bel/"
+  }, {
+    "name" : "Итранзишэн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/itranzishen/"
+  }, {
+    "name" : "ИТТАС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ittas/"
+  }, {
+    "name" : "Йеллоу",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yellou/"
+  }, {
+    "name" : "Йондер Медиа Мобайл БиУай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yonder-media-mobayl-biuay/"
+  }, {
+    "name" : "Йотек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yotek/"
+  }, {
+    "name" : "К-Софтекс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/k-softeks/"
+  }, {
+    "name" : "Каноэ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kanoe/"
+  }, {
+    "name" : "КапиталОн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/capitalon/"
+  }, {
+    "name" : "Капитан Шоу",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kapitan-shou/"
+  }, {
+    "name" : "КаргоТрансКонсалт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kargotranskonsalt/"
+  }, {
+    "name" : "КАРДИАН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kardian/"
+  }, {
+    "name" : "Кардиганс Гейминг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kardigans-geyming/"
+  }, {
+    "name" : "Кариид",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kariid/"
+  }, {
+    "name" : "КартэБай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/karteby/"
+  }, {
+    "name" : "Каспи Софтвер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cuspysoftware/"
+  }, {
+    "name" : "Кастомгеймзстудио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kastomgeymzstudio/"
+  }, {
+    "name" : "Квантэк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kvantek/"
+  }, {
+    "name" : "Квентин инновационное образование",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kventin-innovatsionnoe-obrazovanie/"
+  }, {
+    "name" : "КвестЛоджик",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/questlogic/"
+  }, {
+    "name" : "КейДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/keydev/"
+  }, {
+    "name" : "КейТуБи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/keytubi/"
+  }, {
+    "name" : "КиберМеханика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cybermechanics/"
+  }, {
+    "name" : "Киберпротект Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kiberprotekt-bel/"
+  }, {
+    "name" : "Кибертон",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsifrovaya-farmakologiya/"
+  }, {
+    "name" : "Килософт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kilosoft/"
+  }, {
+    "name" : "Кино-мо Текнолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kino-mo-teknolodjis/"
+  }, {
+    "name" : "КЛ Инвест Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kl-invest-grupp/"
+  }, {
+    "name" : "КЛАРИТИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/klariti/"
+  }, {
+    "name" : "Кларо Дата Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/klaro-data-solyushns/"
+  }, {
+    "name" : "Клевер Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/klever-sistems/"
+  }, {
+    "name" : "Клевер Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/klever-tekhnolodzhi/"
+  }, {
+    "name" : "КлеверДев Софтваре",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kleverdev-softvare/"
+  }, {
+    "name" : "Клиентские Решения",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/client-solutions/"
+  }, {
+    "name" : "Клик Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/klik-media/"
+  }, {
+    "name" : "КЛЭВЭ ЛЭБС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kleve-lebs/"
+  }, {
+    "name" : "Клэвэтура",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/klevetura/"
+  }, {
+    "name" : "КМ Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/km-lab/"
+  }, {
+    "name" : "КН ТЕХНОЛОДЖИС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kn-tekhnolodzhis/"
+  }, {
+    "name" : "Когнитек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kognitek/"
+  }, {
+    "name" : "Код Инспирэйшн Про",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kod-inspireyshn-pro/"
+  }, {
+    "name" : "КодерБи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/koderbi/"
+  }, {
+    "name" : "КОДИВЕНТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kodevent/"
+  }, {
+    "name" : "Кодинга",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kodinga/"
+  }, {
+    "name" : "Коин брокер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/koin-broker/"
+  }, {
+    "name" : "Колос Венчурс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kolos-venchurs/"
+  }, {
+    "name" : "Комбилдинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/combilding/"
+  }, {
+    "name" : "КомесКрипт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/crypto/comes-crypt/"
+  }, {
+    "name" : "КометаРад",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kometarad/"
+  }, {
+    "name" : "КОМПАК",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kompak/"
+  }, {
+    "name" : "Компания Электронных Платежей \"АССИСТ\"",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kompaniya-elektronnykh-platezhey-assist/"
+  }, {
+    "name" : "Комплит Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/komplit-soft/"
+  }, {
+    "name" : "КонсенсусЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/konsensuslab/"
+  }, {
+    "name" : "Конструкторское бюро \"Оптические технологии\"",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/konstruktorskoe-byuro-opticheskie-tekhnologii/"
+  }, {
+    "name" : "Конструкторское бюро системного программирования",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/konstruktorskoe-byuro-sistemnogo-programmirovaniya/"
+  }, {
+    "name" : "КонтактЛайнСервис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kontaktlaynservis/"
+  }, {
+    "name" : "Корал Тим",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/koral-tim/"
+  }, {
+    "name" : "Корпитек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/korpitek/"
+  }, {
+    "name" : "Кортлекс Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kortleks-bel/"
+  }, {
+    "name" : "Котвек",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cotvec/"
+  }, {
+    "name" : "КОУДКЭЙВ ПРО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/koudkeyv-pro/"
+  }, {
+    "name" : "КОЭЛС-БЕЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/koels-bel/"
+  }, {
+    "name" : "КПЕ Центр разработки",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kpe-tsentr-razrabotki/"
+  }, {
+    "name" : "Крайнет",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kraynet/"
+  }, {
+    "name" : "Крафтсмен",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/craftsmen/"
+  }, {
+    "name" : "Кредит портал бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kredit-portal-bay/"
+  }, {
+    "name" : "КРЕЙТЕКС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kreyteks/"
+  }, {
+    "name" : "КреоКонцепт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kreokontsept/"
+  }, {
+    "name" : "Крипто брокер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/crypto/kripto-broker/"
+  }, {
+    "name" : "КриптоВольт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cryptovolt/"
+  }, {
+    "name" : "КРИПТОСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsentr-strategicheskikh-razrabotok-kriptosoft/"
+  }, {
+    "name" : "Кристалл Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kristall-soft/"
+  }, {
+    "name" : "Кристи Трэвел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kristi-trevel/"
+  }, {
+    "name" : "КРОКВИН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/krokvin/"
+  }, {
+    "name" : "Крононсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/krononsoft/"
+  }, {
+    "name" : "КСмарт Софтваре",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/godel-teknolodjis-yurop/"
+  }, {
+    "name" : "Куки Эдженси",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kuki-edzhensi/"
+  }, {
+    "name" : "Кулешерия лейн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kulesheriya-leyn/"
+  }, {
+    "name" : "Куфар Тех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/Kufar_Tech/"
+  }, {
+    "name" : "Кьюликс Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kyuliks-sistems/"
+  }, {
+    "name" : "КэпФлоуНэт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kepflounet/"
+  }, {
+    "name" : "Кэтлоджик",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ketlodzhik/"
+  }, {
+    "name" : "КЮТТИК СОЛЮШЕНС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kyuttik-solyushens/"
+  }, {
+    "name" : "Лаборатории Инвенто",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/laboratorii-invento/"
+  }, {
+    "name" : "Лаборатория изобретений",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/laboratoriya-izobreteniy/"
+  }, {
+    "name" : "Лазерском",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lazerskom/"
+  }, {
+    "name" : "Лайт Вел Организейшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/layt-vel-organizeyshn/"
+  }, {
+    "name" : "Лайфтех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/layfteh/"
+  }, {
+    "name" : "Ланит-Технологии МН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lanit-tekhnologii-mn/"
+  }, {
+    "name" : "ЛанСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lansoft/"
+  }, {
+    "name" : "ЛАЦИТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lacit/"
+  }, {
+    "name" : "ЛВ Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lv-technology/"
+  }, {
+    "name" : "ЛВО Интернешнл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lvo-interneshnl/"
+  }, {
+    "name" : "Левелпро",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/levelpro/"
+  }, {
+    "name" : "Леверекс Интернешнл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/levereks-interneshnl/"
+  }, {
+    "name" : "ЛЕГАТ БАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/legat-bay/"
+  }, {
+    "name" : "ЛЕЙМИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/leymi/"
+  }, {
+    "name" : "ЛемеЛ Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lemel-labs/"
+  }, {
+    "name" : "Летающие Медведи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kakadu-development/"
+  }, {
+    "name" : "Либертанго",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/libertango/"
+  }, {
+    "name" : "Либрасофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/librasoft/"
+  }, {
+    "name" : "Ливмастер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/livmaster/"
+  }, {
+    "name" : "ЛИДИЯ ТЕХНОЛОДЖИС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lidiya-tekhnolodzhis/"
+  }, {
+    "name" : "ЛИНДА-ДЕВЕЛОПМЕНТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/linda-development/"
+  }, {
+    "name" : "Линкандо",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/linkando/"
+  }, {
+    "name" : "Линкер Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/linkersolyushns/"
+  }, {
+    "name" : "Линкс Информационные Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/links-informatsionnye-tekhnologii/"
+  }, {
+    "name" : "Лиссом",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mayfort-solyushens/"
+  }, {
+    "name" : "ЛОДЖИК ВЭЙ СОЛЮШЕНЗ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lodjik-vey-solyushenz/"
+  }, {
+    "name" : "Лоджик Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lodjik-development/"
+  }, {
+    "name" : "ЛОППИ ПОППИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/loppi-poppi/"
+  }, {
+    "name" : "ЛУГЕР Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/luger-inzhiniring/"
+  }, {
+    "name" : "Лумос",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lumos/"
+  }, {
+    "name" : "Лучший репетитор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/repetitor-best/"
+  }, {
+    "name" : "ЛЦС Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ltss-grupp/"
+  }, {
+    "name" : "ЛюксСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lyukssoft/"
+  }, {
+    "name" : "ЛюксСофт плюс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lyukssoft-plyus/"
+  }, {
+    "name" : "ЛюмонДевс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/lyumondevs/"
+  }, {
+    "name" : "МайкроДизайн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/MicroDesign/"
+  }, {
+    "name" : "Майндтек Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/neotek-development/"
+  }, {
+    "name" : "Майнинг Инвест",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mayning-invest/"
+  }, {
+    "name" : "МайСтрим",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/maystrim/"
+  }, {
+    "name" : "Майфин",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mayfin/"
+  }, {
+    "name" : "МалидиСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/malidisoft/"
+  }, {
+    "name" : "МамонтДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mamontdev/"
+  }, {
+    "name" : "Манао Дев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/manao-dev/"
+  }, {
+    "name" : "МАПСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mapsoft/"
+  }, {
+    "name" : "МАРКЕТ ДАТА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/market-data/"
+  }, {
+    "name" : "Масштабные решения",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/masshtabnye-resheniya/"
+  }, {
+    "name" : "Математические Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/MathTech/"
+  }, {
+    "name" : "МВП",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mvp/"
+  }, {
+    "name" : "Медиа Лайн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/morzen/"
+  }, {
+    "name" : "МедиаИзмеритель",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mediaizmeritel/"
+  }, {
+    "name" : "Международный деловой Альянс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mezhdunarodnyy-delovoy-alyans/"
+  }, {
+    "name" : "Мелиус Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/melius-soft/"
+  }, {
+    "name" : "МенталАппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mentalapps/"
+  }, {
+    "name" : "Мералайн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/meralayn/"
+  }, {
+    "name" : "МераСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/merasoft/"
+  }, {
+    "name" : "Мета Плей",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/meta-play/"
+  }, {
+    "name" : "МетаФорс Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/metafors-tekhnolodzhi/"
+  }, {
+    "name" : "МетаЭра",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/metaera/"
+  }, {
+    "name" : "МЕТРИКРОСТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/metrikrost/"
+  }, {
+    "name" : "МигСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/migsoft/"
+  }, {
+    "name" : "Микасенсор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mikasensor/"
+  }, {
+    "name" : "Миротек Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mirotek-inzhiniring/"
+  }, {
+    "name" : "МиСофт НВП",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/misoft-nvp/"
+  }, {
+    "name" : "Митрида",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mitrida/"
+  }, {
+    "name" : "Мобеклс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mobekls/"
+  }, {
+    "name" : "Мобикон-Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mobikon-media/"
+  }, {
+    "name" : "Мобильная аналитика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mobilnaya-analitika/"
+  }, {
+    "name" : "Мобирикс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mobiriks/"
+  }, {
+    "name" : "Могилевский региональный информационный центр",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mogilevskiy-regionalnyy-informatsionnyy-tsentr/"
+  }, {
+    "name" : "МОДИС Тех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/modis-teh/"
+  }, {
+    "name" : "Модсен",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/modsen/"
+  }, {
+    "name" : "Модул Экс Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/module-ex-technology/"
+  }, {
+    "name" : "Морэйн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/moreyn/"
+  }, {
+    "name" : "Мрксофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mrksoft/"
+  }, {
+    "name" : "МРЭИД Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mreid-development/"
+  }, {
+    "name" : "Мудрый Код",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/vayserket-softver-bel/"
+  }, {
+    "name" : "Мэйн Плэйер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/meyn-pleyer/"
+  }, {
+    "name" : "МэйнСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/meynsoft/"
+  }, {
+    "name" : "МэпДэйта",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mepdeyta/"
+  }, {
+    "name" : "Мэргон Инженеринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/mergon-injenering/"
+  }, {
+    "name" : "Мэрироуз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/merirouz/"
+  }, {
+    "name" : "Н-эйбл Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/solarvindz-msp-tekhnolodzhi/"
+  }, {
+    "name" : "Навексофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/naveksoft/"
+  }, {
+    "name" : "НавиИС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/naviIS/"
+  }, {
+    "name" : "НавирИТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/navirit/"
+  }, {
+    "name" : "Нагалос",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nagalos/"
+  }, {
+    "name" : "Надежные программы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nadejnye-programmy/"
+  }, {
+    "name" : "Найнсевен",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/naynseven/"
+  }, {
+    "name" : "НАСТОЯЩАЯ ЦИФРОВАЯ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nastoyashchaya-cifrovaya/"
+  }, {
+    "name" : "Настоящие технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nastoyashchie-tekhnologii/"
+  }, {
+    "name" : "Научно-технический центр НЕБА - Встраиваемые технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nauchno-tekhnicheskiy-tsentr-neba-vstraivaemye-tekhnologii/"
+  }, {
+    "name" : "НАУЧСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nauchsoft/"
+  }, {
+    "name" : "Начало времён",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nachalo-vremyen/"
+  }, {
+    "name" : "Незабудка Софтвер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nezabudka-softver/"
+  }, {
+    "name" : "Нейробел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/neurobel/"
+  }, {
+    "name" : "НЕКЛО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/neklo/"
+  }, {
+    "name" : "Немика софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nemika-soft/"
+  }, {
+    "name" : "НЕО ПЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/neo-pey/"
+  }, {
+    "name" : "НеоКрипт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/crypto/neo-crypto/"
+  }, {
+    "name" : "Нерв геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nerv-geymz/"
+  }, {
+    "name" : "НетКрэкерБел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/netkrekerbel/"
+  }, {
+    "name" : "Нешта Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/neshta-media/"
+  }, {
+    "name" : "Нива-Мотор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/niva-motor/"
+  }, {
+    "name" : "НитСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nitsoft/"
+  }, {
+    "name" : "Новаком Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novakom-grupp/"
+  }, {
+    "name" : "Новаком Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novakom-sistems/"
+  }, {
+    "name" : "Новая Папка Геймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novaya-papka-geyms/"
+  }, {
+    "name" : "НовоСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novosoft/"
+  }, {
+    "name" : "НовоЭкспоПром",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novoekspoprom/"
+  }, {
+    "name" : "Новые финансовые системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/new-financial-systems/"
+  }, {
+    "name" : "Новые цифровые технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novye-tsifrovye-tekhnologii/"
+  }, {
+    "name" : "Новый Код",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/novyy-kod/"
+  }, {
+    "name" : "Нода Ноль",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/zero-node/"
+  }, {
+    "name" : "НОМАРИ ПРОДАКШН",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nomari-prodakshn/"
+  }, {
+    "name" : "НОРБЕЛ КОНСАЛТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/norbel-konsalt/"
+  }, {
+    "name" : "Норд-Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nord-soft/"
+  }, {
+    "name" : "Норс АйТи Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nors-ayti-grupp/"
+  }, {
+    "name" : "НПЦ многофункциональных беспилотных комплексов",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/npc-mnogofunkcionalnyh-bespilotnyh-kompleksov/"
+  }, {
+    "name" : "НТ Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nt-solutions/"
+  }, {
+    "name" : "Нуга Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nuga-development/"
+  }, {
+    "name" : "Нью Айти Аутсорс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nyu-ayti-autsors/"
+  }, {
+    "name" : "Нэкстсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/nekstsoft/"
+  }, {
+    "name" : "НЭОЛАБ ТЕХНОЛОДЖИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/neolab-technology/"
+  }, {
+    "name" : "Образовательные системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/obrazovatelnye-sistemy/"
+  }, {
+    "name" : "Объединенная майнинговая компания",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kompaniya-umco/"
+  }, {
+    "name" : "ОбъектСтиль",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/obektstil/"
+  }, {
+    "name" : "Одна Подписка",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/odna-podpiska/"
+  }, {
+    "name" : "ОЕМ Тех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oem-teh/"
+  }, {
+    "name" : "Озитэг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oziteg/"
+  }, {
+    "name" : "ОЗОН Рокет Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ozon-roket-bel/"
+  }, {
+    "name" : "ОКСАДЖАЙЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oksadjayl/"
+  }, {
+    "name" : "Оксиджен Технолоджиес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oksidzhen-tekhnolodzhies/"
+  }, {
+    "name" : "ОксСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/okssoft/"
+  }, {
+    "name" : "Октопус Геймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oktopus-geyms/"
+  }, {
+    "name" : "ОЛЛСПОРТС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ollsports/"
+  }, {
+    "name" : "Омега Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/omega-solutions/"
+  }, {
+    "name" : "Омегасофтвер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/omegasoftver/"
+  }, {
+    "name" : "ОмниЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/omnilab/"
+  }, {
+    "name" : "ОМОП-фория",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/omop-foriya/"
+  }, {
+    "name" : "ОМП Систем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/omp-sistem/"
+  }, {
+    "name" : "Он Зэ Спот Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/on-ze-spot-development/"
+  }, {
+    "name" : "Онде исследования и разработки",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/onde-issledovaniya-i-razrabotki/"
+  }, {
+    "name" : "Онилаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/onilab/"
+  }, {
+    "name" : "Онлайн Маршрутки",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/onlayn-marshrutki/"
+  }, {
+    "name" : "Онлайн Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/onlayn-media/"
+  }, {
+    "name" : "Онтид софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ontid-soft/"
+  }, {
+    "name" : "ООО \"Найтивия\"",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/naitivia/"
+  }, {
+    "name" : "ОпенМайГейм",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/openmaygeym/"
+  }, {
+    "name" : "Оператор кредитного трафика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/operator-kreditnogo-trafika/"
+  }, {
+    "name" : "Оплати",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oplati/"
+  }, {
+    "name" : "ОптикСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/optiksoft/"
+  }, {
+    "name" : "ОР Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/or-development/"
+  }, {
+    "name" : "Оранж Процесс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/oranzh-protsess/"
+  }, {
+    "name" : "ОрганикСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/organiksoft/"
+  }, {
+    "name" : "Орион Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/orion-soft/"
+  }, {
+    "name" : "ОСМП БЕЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/osmp-bel/"
+  }, {
+    "name" : "Открытый контакт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/otkrytyy-kontakt/"
+  }, {
+    "name" : "Оулс Груп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ouls-grup/"
+  }, {
+    "name" : "Павага Гейминг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pavaga-geyming/"
+  }, {
+    "name" : "Пайн Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/payn-soft/"
+  }, {
+    "name" : "Палессит",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/palessit/"
+  }, {
+    "name" : "Паралект",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/paralekt/"
+  }, {
+    "name" : "Параметры Запуска",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/parametry-zapuska/"
+  }, {
+    "name" : "ПаркЛаб Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/parklab-tekhnologii/"
+  }, {
+    "name" : "Парта АйО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/parta-ayo/"
+  }, {
+    "name" : "ПВТех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pvtekh/"
+  }, {
+    "name" : "Первый номер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pervyy-nomer/"
+  }, {
+    "name" : "Первый семейный портал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pervyy-semeynyy-portal/"
+  }, {
+    "name" : "Перфект Матч",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/perfekt-match/"
+  }, {
+    "name" : "Пи-консалт бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pi-konsalt-bay/"
+  }, {
+    "name" : "ПикселПлекс Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pikselpleks-labs/"
+  }, {
+    "name" : "Пиксель Интернет",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ooo-piksel-internet/"
+  }, {
+    "name" : "Пиксолио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/piksolio/"
+  }, {
+    "name" : "ПинКарс Юнайтед",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pinkars-yunayted/"
+  }, {
+    "name" : "ПитерзГарден",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/piterzgarden/"
+  }, {
+    "name" : "ПиЭйчПиДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pieychpidev/"
+  }, {
+    "name" : "Платупус Ентертейнмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/platupus-enterteynment/"
+  }, {
+    "name" : "Платформа \"Медикт\"",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/platforma-medikt/"
+  }, {
+    "name" : "Платформа образования",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/platforma-obrazovaniya/"
+  }, {
+    "name" : "ПлатформИО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/platformio/"
+  }, {
+    "name" : "Плейдей",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pleydey/"
+  }, {
+    "name" : "ПлейсДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pleysdev/"
+  }, {
+    "name" : "ПЛЮС ТДИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/plyus-tdi/"
+  }, {
+    "name" : "Позитив Вью",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pozitiv-vyu/"
+  }, {
+    "name" : "ПОИСКОВЫЕ РЕШЕНИЯ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/poiskovye-resheniya/"
+  }, {
+    "name" : "Покет Аппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/poket-apps/"
+  }, {
+    "name" : "Правильные Интеграторы Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pravilnye-integratory-grupp/"
+  }, {
+    "name" : "Прайм Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/praym-tekhnolodzhis/"
+  }, {
+    "name" : "Прас",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pras/"
+  }, {
+    "name" : "ПРАЦА БАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pratsa-bay/"
+  }, {
+    "name" : "Премиум Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/premium-soft/"
+  }, {
+    "name" : "Пресс Фире Гамес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/blictim/"
+  }, {
+    "name" : "ПРИЗМА ПЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/prizma-pey/"
+  }, {
+    "name" : "Прикладные информационные технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kerneliks/"
+  }, {
+    "name" : "Прикладные системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/prikladnye-sistemy/"
+  }, {
+    "name" : "Прим Брокер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/prim-broker/"
+  }, {
+    "name" : "ПРМ Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/prm-soft/"
+  }, {
+    "name" : "Про Развитие",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pro-razvitie/"
+  }, {
+    "name" : "Прогмакс Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/progmaks-development/"
+  }, {
+    "name" : "Программные компоненты",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/programmnye-komponenty/"
+  }, {
+    "name" : "Программные решения плюс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/programmnye-resheniya-plyus/"
+  }, {
+    "name" : "Проект Дилбай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/proekt-dilbay/"
+  }, {
+    "name" : "Проект-М",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/proekt-m/"
+  }, {
+    "name" : "Пропеллер План",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/propeller-plan/"
+  }, {
+    "name" : "Простые программы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/prostye-programmy/"
+  }, {
+    "name" : "ПРОФ-ИТ ИННОВАЦИИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/prof-it-innovatsii/"
+  }, {
+    "name" : "ПС Брэнч Севен",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ps-brench-seven/"
+  }, {
+    "name" : "ПСТ Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pst-labs/"
+  }, {
+    "name" : "ПТМЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ptmlab/"
+  }, {
+    "name" : "ПэйФормЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/payformlab/"
+  }, {
+    "name" : "Р-вольвер Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/r-volver-tekhnolodzhis/"
+  }, {
+    "name" : "Р-НОКС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/r-noks/"
+  }, {
+    "name" : "Р-Эйдж",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/r-eydzh/"
+  }, {
+    "name" : "Радметрон",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/radmetron/"
+  }, {
+    "name" : "Расвиком Сервис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rasvikom-service/"
+  }, {
+    "name" : "РБС Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rbs-soft/"
+  }, {
+    "name" : "РЕ-Немига",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/re-nemiga/"
+  }, {
+    "name" : "РеалСофт Групп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/realsoft-grupp/"
+  }, {
+    "name" : "Реальность Будущего",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/future-reality/"
+  }, {
+    "name" : "Регула",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/regula/"
+  }, {
+    "name" : "РЕД БРОКЕР",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/red-broker/"
+  }, {
+    "name" : "РЕДАЛЬФА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/redalfa/"
+  }, {
+    "name" : "РедАрт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/redart/"
+  }, {
+    "name" : "Рекомерс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rekomers/"
+  }, {
+    "name" : "Ренова Вижн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/renova-vizhn/"
+  }, {
+    "name" : "Ресинк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/resink/"
+  }, {
+    "name" : "Реслив",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/resliv/"
+  }, {
+    "name" : "Рести Сервис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/resti-servis/"
+  }, {
+    "name" : "Ридотто",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/Ridotto/"
+  }, {
+    "name" : "РИФТЭК",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/riftek/"
+  }, {
+    "name" : "РичБрэйнс Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/richbreyns-solyushens/"
+  }, {
+    "name" : "РиэлтБай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rieltbay/"
+  }, {
+    "name" : "РИЭЛТИНГ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rielting/"
+  }, {
+    "name" : "РНД технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rnd-tekhnologii/"
+  }, {
+    "name" : "Роботизированные системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/robotic-systems/"
+  }, {
+    "name" : "Ровенком",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rovenkom/"
+  }, {
+    "name" : "Розум Роботикс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rozum-robotiks/"
+  }, {
+    "name" : "Розум Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rozum-sistems/"
+  }, {
+    "name" : "РОКЕТ ПРОДЖЕКТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/roket-prodjekt/"
+  }, {
+    "name" : "Рубиройд Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rubiroyd-development/"
+  }, {
+    "name" : "Рутин Аутомэйшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rutin-automeyshn/"
+  }, {
+    "name" : "РэдБарк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/redbark/"
+  }, {
+    "name" : "Рэдис Бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/redis-bay/"
+  }, {
+    "name" : "Рэднэвис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/rednevis/"
+  }, {
+    "name" : "Рэдсан Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/redsan-solyushns/"
+  }, {
+    "name" : "Рэкун технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/raccoon-technology/"
+  }, {
+    "name" : "С-Терра Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/s-terra-bel/"
+  }, {
+    "name" : "Сабер БГС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/saber-bgs/"
+  }, {
+    "name" : "Сайберити",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cyberiti/"
+  }, {
+    "name" : "Сайберри СиАйЭс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sayberri-siayes/"
+  }, {
+    "name" : "САКОТИС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sakotis/"
+  }, {
+    "name" : "Сакцесс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sakcess/"
+  }, {
+    "name" : "Сампад",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sampad/"
+  }, {
+    "name" : "САМСОЛЮШНС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/samsolyushns/"
+  }, {
+    "name" : "САПР-АРТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sapr-art/"
+  }, {
+    "name" : "Сателлит Инновейшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/satellit-innoveyshns/"
+  }, {
+    "name" : "СВАПС системз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/svaps-sistemz/"
+  }, {
+    "name" : "СвежийСок",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/svejiysok/"
+  }, {
+    "name" : "СВОРТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/svort/"
+  }, {
+    "name" : "СВЭГ МАША",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sveg-masha/"
+  }, {
+    "name" : "СВЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/svey/"
+  }, {
+    "name" : "Сделано Цифровым",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sdelano-tsifrovym/"
+  }, {
+    "name" : "СДКН Диджитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sdkn-didzhital/"
+  }, {
+    "name" : "Северекс Бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/severeks-bay/"
+  }, {
+    "name" : "Седон БЛР",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sedon-blr/"
+  }, {
+    "name" : "Секьюрити Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sekyuriti-lab/"
+  }, {
+    "name" : "Селадон",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/seladon-development/"
+  }, {
+    "name" : "СЕНЛА ГРУП",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sienlia-grup/"
+  }, {
+    "name" : "Сенсис Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sensis-inzhiniring/"
+  }, {
+    "name" : "Сенсотроника",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sensotronika/"
+  }, {
+    "name" : "Сео Хаус Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/seo-house-soft/"
+  }, {
+    "name" : "Сервисные интеллектуальные системы и продукты",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/servisnye-intellektualnye-sistemy-i-produkty/"
+  }, {
+    "name" : "Серпико",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/serpiko/"
+  }, {
+    "name" : "Си Би Мобайл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/si-bi-mobayl/"
+  }, {
+    "name" : "Сивил Проджэкт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sivil-prodzhekt/"
+  }, {
+    "name" : "СимфониАрт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/simfoniart/"
+  }, {
+    "name" : "Синапс Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sinaps-sistems/"
+  }, {
+    "name" : "Синезис Стратус",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sinezis-stratus/"
+  }, {
+    "name" : "СинемаЛаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sinemalab/"
+  }, {
+    "name" : "Синергия МС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sinergiya-ms/"
+  }, {
+    "name" : "Синерик ЭйАй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sinerik-eyay/"
+  }, {
+    "name" : "Синтегрико",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sintegriko/"
+  }, {
+    "name" : "Синтелона",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sintelona/"
+  }, {
+    "name" : "Сиркьют Инжиниринг Технолоджиз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sirkyut-inzhiniring-tekhnolodzhiz/"
+  }, {
+    "name" : "СисАп Диджитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sisap-didzhital/"
+  }, {
+    "name" : "СИСТЕМНЫЕ ТЕХНОЛОГИИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sistemnye-tehnologii/"
+  }, {
+    "name" : "Системный Интегратор Плюс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sistemnyy-integrator-plyus/"
+  }, {
+    "name" : "СитиОС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sitios/"
+  }, {
+    "name" : "СитиСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sitisoft/"
+  }, {
+    "name" : "СК Инновейшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cq-innovations/"
+  }, {
+    "name" : "СК Софт Продакшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sk-soft-prodakshn/"
+  }, {
+    "name" : "Скайбуфер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/skaybufer/"
+  }, {
+    "name" : "Скайрокет Геймс ЭлЭлСи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/geyms-bend/"
+  }, {
+    "name" : "СКАЙСТАРТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/skaystart/"
+  }, {
+    "name" : "СКДО Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/skdo-sistems/"
+  }, {
+    "name" : "Скедюлер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/skedyuler/"
+  }, {
+    "name" : "СкилСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sqilsoft/"
+  }, {
+    "name" : "Скорум",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/skorum/"
+  }, {
+    "name" : "СКЭНД",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/skend/"
+  }, {
+    "name" : "СЛИВКИ БАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/slivki-bay/"
+  }, {
+    "name" : "СЛС Прайм Технолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sls-praym-tekhnolodzhi/"
+  }, {
+    "name" : "Слэмсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/slemsoft/"
+  }, {
+    "name" : "СМ Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sm-tehnolodjis/"
+  }, {
+    "name" : "Смарт Лид Солюшенз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/apps-ti/"
+  }, {
+    "name" : "СмартАйТи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smartayti/"
+  }, {
+    "name" : "Смартпро",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smartpro/"
+  }, {
+    "name" : "СмартПроцессинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smartprocessing/"
+  }, {
+    "name" : "Смартспел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smartspel/"
+  }, {
+    "name" : "СмартТехноСенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smarttekhnosens/"
+  }, {
+    "name" : "Смартум Эрэндди",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smartum-erenddi/"
+  }, {
+    "name" : "СмартЭйрКей-Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smarteyrkey-bel/"
+  }, {
+    "name" : "СмартЭксперт Плюс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smartekspert-plyus/"
+  }, {
+    "name" : "СМБизнес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smbiznes/"
+  }, {
+    "name" : "СМР-Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/smr-soft/"
+  }, {
+    "name" : "СМС Бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sms-by/"
+  }, {
+    "name" : "СнакиГеймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/snaki%20games/"
+  }, {
+    "name" : "СНТ-продакшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/snt-prodakshn/"
+  }, {
+    "name" : "Совершенный код",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sovershennyy-kod/"
+  }, {
+    "name" : "Современные гостиничные технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sovremennye-gostinichnye-tekhnologii/"
+  }, {
+    "name" : "Современные технологии торговли",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sovremennye-tekhnologii-torgovli/"
+  }, {
+    "name" : "СоколДев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sokoldev/"
+  }, {
+    "name" : "СОЛАР ЛС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/solar-ls/"
+  }, {
+    "name" : "СолбегСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/solbegsoft/"
+  }, {
+    "name" : "Солведис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/solvedis/"
+  }, {
+    "name" : "СолвИтБай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/solvitbay/"
+  }, {
+    "name" : "Солид Дата",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/solid-data/"
+  }, {
+    "name" : "Сонэйм Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/soneym-solyushns/"
+  }, {
+    "name" : "Сотбифай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sotbifay/"
+  }, {
+    "name" : "Софт коллекция",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/soft-kollektsiya/"
+  }, {
+    "name" : "Софтарекс Технолоджиес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softareks-tehnolodjies/"
+  }, {
+    "name" : "Софтвейл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softveyl/"
+  }, {
+    "name" : "Софтгарантсервис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softgarantservis/"
+  }, {
+    "name" : "Софтек Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softek-lab/"
+  }, {
+    "name" : "Софтера Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softera-solyushns/"
+  }, {
+    "name" : "СофтИнноватиксПлюс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softinnovati%D1%81splus/"
+  }, {
+    "name" : "СОФТКЛУБ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softklub/"
+  }, {
+    "name" : "СОФТКЛУБ – Центр разработки",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softklub--centr-razrabotki/"
+  }, {
+    "name" : "СофтЛофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softloft/"
+  }, {
+    "name" : "Софтнетикс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softnetiks/"
+  }, {
+    "name" : "Софтомнител",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softomnitel/"
+  }, {
+    "name" : "СофтРитейл Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softretail-development/"
+  }, {
+    "name" : "СофтСервис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softservis/"
+  }, {
+    "name" : "СофтТеко",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softteco/"
+  }, {
+    "name" : "СофтТеч Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softtech-development/"
+  }, {
+    "name" : "СОФТХАБ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softkhab/"
+  }, {
+    "name" : "СофтХаус",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softkhaus/"
+  }, {
+    "name" : "СофтЭксперт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softekspert/"
+  }, {
+    "name" : "Спесифик-Груп Софтвэ Девелопмент Дивижн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/spesifik-grup-softve-development-divijn/"
+  }, {
+    "name" : "Спортдата",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sportdata/"
+  }, {
+    "name" : "Спортсгейм технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sportsgeym-tekhnolodzhis/"
+  }, {
+    "name" : "СпроАйТи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sproayti/"
+  }, {
+    "name" : "СпурАйТи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/spurayti/"
+  }, {
+    "name" : "Стайлсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/staylsoft/"
+  }, {
+    "name" : "СтаркГеймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/starkgeymz/"
+  }, {
+    "name" : "СтарПлэй корп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/starpley-korp/"
+  }, {
+    "name" : "Старт Мэттер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/start-metter/"
+  }, {
+    "name" : "СтарТап Геймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/startap-geyms/"
+  }, {
+    "name" : "СТиМ-техно",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/stim-te%D1%81hno/"
+  }, {
+    "name" : "СториМод",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/storimod/"
+  }, {
+    "name" : "СтратНаноТек Инвест",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/stratnanotek-invest/"
+  }, {
+    "name" : "СТРИМКЭПИТАЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/strimkepital/"
+  }, {
+    "name" : "Стримс Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/strims-development/"
+  }, {
+    "name" : "СтронгСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/strongsoft/"
+  }, {
+    "name" : "Студия Райт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/studiya-rayt/"
+  }, {
+    "name" : "Стэк Адванс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/stek-advans/"
+  }, {
+    "name" : "СТЭКЛЭВЭЛГРУПП",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/steklevelgrupp/"
+  }, {
+    "name" : "СуматоСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sumatosoft/"
+  }, {
+    "name" : "Суперапп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/superapp/"
+  }, {
+    "name" : "СУПЕРЛЕВЕЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/superlevel/"
+  }, {
+    "name" : "Суппорт чейн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/support-cheyn/"
+  }, {
+    "name" : "Сфера развития",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sfera-razvitiya/"
+  }, {
+    "name" : "Т-Финтех Разработка",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tinkoff-tsentr-razrabotki/"
+  }, {
+    "name" : "ТАКТИЛ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/taktil/"
+  }, {
+    "name" : "Таленс БАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/talens-bay/"
+  }, {
+    "name" : "Тандер Аппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tander-apps/"
+  }, {
+    "name" : "ТапЛэб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tapleb/"
+  }, {
+    "name" : "ТаргСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/targsoft/"
+  }, {
+    "name" : "ТачСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tachsoft/"
+  }, {
+    "name" : "Твикки Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tvikki-lab/"
+  }, {
+    "name" : "Твин Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tvin-solyushens/"
+  }, {
+    "name" : "Твистеллар",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tvistellar/"
+  }, {
+    "name" : "Твоя столицааналитикс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tvoya-stolicaanalitiks/"
+  }, {
+    "name" : "Тектус Медиа",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tektus-media/"
+  }, {
+    "name" : "ТекХайф",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tekkhayf/"
+  }, {
+    "name" : "Терраскейл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/terraskeyl/"
+  }, {
+    "name" : "ТЕРРИТОРИЯ АЙТИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/territoriya-ayti/"
+  }, {
+    "name" : "Тета системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/teta-sistems/"
+  }, {
+    "name" : "Техартгруп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/itechart-group/"
+  }, {
+    "name" : "ТехМайнд Сервисес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/te%D1%81hm%D1%88nd-servi%D1%81es/"
+  }, {
+    "name" : "ТехноИнновация",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tekhnoinnovatsiya/"
+  }, {
+    "name" : "Технологии Виртуальной Реальности",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tehnologii-virtualnoy-realnosti/"
+  }, {
+    "name" : "Технологии управления проектами",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tehnologii-upravleniya-proektami/"
+  }, {
+    "name" : "Технотон инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tehnoton-injiniring/"
+  }, {
+    "name" : "Техспул",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tehspul/"
+  }, {
+    "name" : "Течкор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/techkor/"
+  }, {
+    "name" : "Тилберг Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tilberg-tekhnologii/"
+  }, {
+    "name" : "ТИЛКОМ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tilkom/"
+  }, {
+    "name" : "ТКП-Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tkp-soft/"
+  }, {
+    "name" : "Тогл Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/toggle-soft/"
+  }, {
+    "name" : "ТОДЕС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/todes/"
+  }, {
+    "name" : "Топ Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/top-soft/"
+  }, {
+    "name" : "Тотал Геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/total-geymz/"
+  }, {
+    "name" : "Точные решения",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tochnye-resheniya/"
+  }, {
+    "name" : "Траектория качества",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tehnologii-kachestva/"
+  }, {
+    "name" : "Трест № 73",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/trest-73/"
+  }, {
+    "name" : "Триггер Студиос",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/trigger-studios/"
+  }, {
+    "name" : "ТриИнком",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/triinkom/"
+  }, {
+    "name" : "Триплдот бай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tripldot-bay/"
+  }, {
+    "name" : "ТРУКОНФ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/trukonf/"
+  }, {
+    "name" : "Трэвел Лайн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/trevel-layn/"
+  }, {
+    "name" : "ТУЛА Консалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tula-konsalting/"
+  }, {
+    "name" : "ТуПлан",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tuplan/"
+  }, {
+    "name" : "Турбомэйтс Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/turbomeyts-soft/"
+  }, {
+    "name" : "Тэквайс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tekvays/"
+  }, {
+    "name" : "Тэксод Технолоджиз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/teksod-tehnolodjiz/"
+  }, {
+    "name" : "Уайт Бёрд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/crypto/ooo-uayt-byerd/"
+  }, {
+    "name" : "УайтМедиа Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/uaytmedia-sistems/"
+  }, {
+    "name" : "УайтСнейк",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/uaytsneyk/"
+  }, {
+    "name" : "Уан Поинт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/uan-point/"
+  }, {
+    "name" : "УИПЕТ СОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/uipet-soft/"
+  }, {
+    "name" : "Умные ДНК Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/umnye-dnk-tekhnologii/"
+  }, {
+    "name" : "Умные Торговые Решения",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/umnye-torgovye-resheniya/"
+  }, {
+    "name" : "Умный код",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/umnyy-kod/"
+  }, {
+    "name" : "УНЕКСБИОТЕХ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/uneksbioteh/"
+  }, {
+    "name" : "Унибелус ИТЦ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/unibelus-itts/"
+  }, {
+    "name" : "Фабрика инноваций и решений",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fabrika-innovaciy-i-resheniy/"
+  }, {
+    "name" : "Фаброс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fabros/"
+  }, {
+    "name" : "Фаворит Систем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/favorit-sistem/"
+  }, {
+    "name" : "Файвли",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fively/"
+  }, {
+    "name" : "Файнекс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fayneks/"
+  }, {
+    "name" : "Фанатика девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fanatika-development/"
+  }, {
+    "name" : "ФастСервАПП",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fastservapp/"
+  }, {
+    "name" : "ФастТур",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fasttour/"
+  }, {
+    "name" : "Фаундэвс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/faundevs/"
+  }, {
+    "name" : "Фаундэкс венчур",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/faundeks-venchur/"
+  }, {
+    "name" : "Фауторес",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fautores/"
+  }, {
+    "name" : "Феномен Геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fenomen-geymz/"
+  }, {
+    "name" : "Фермент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ferment/"
+  }, {
+    "name" : "ФинБай ИТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/finbay-it/"
+  }, {
+    "name" : "Финвин технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/finvin-tekhnolodzhis/"
+  }, {
+    "name" : "Финмаркет Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/finmarket-soft/"
+  }, {
+    "name" : "Финрокет",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/finroket/"
+  }, {
+    "name" : "Финсельват",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/finselvat/"
+  }, {
+    "name" : "Финстек Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/finstek-bel/"
+  }, {
+    "name" : "ФинТех Брокер",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fintech-broker/"
+  }, {
+    "name" : "Финтех Инвест",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fintech-invest/"
+  }, {
+    "name" : "Финтех капитал энд кастоди",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fintekh-kapital-end-kastodi/"
+  }, {
+    "name" : "Финтехсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fintekhsoft/"
+  }, {
+    "name" : "ФинЦифра",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fintsifra/"
+  }, {
+    "name" : "фирма АРС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/firma-ars/"
+  }, {
+    "name" : "Флёр Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fleur-lab/"
+  }, {
+    "name" : "ФоксТри",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fokstri/"
+  }, {
+    "name" : "Форанкс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/foranks/"
+  }, {
+    "name" : "ФордэКонсалтинг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fordekonsalting/"
+  }, {
+    "name" : "Форкдом Солюшнс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/forkdom-solutions/"
+  }, {
+    "name" : "Фортвижн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fortvizhn/"
+  }, {
+    "name" : "Фосса-ИТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fossa-it/"
+  }, {
+    "name" : "ФОТЭК",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fotek/"
+  }, {
+    "name" : "ФП Трэйд",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fp-treyd/"
+  }, {
+    "name" : "Фринто",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/frinto/"
+  }, {
+    "name" : "Фриплэй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fripley/"
+  }, {
+    "name" : "ФронтПоинт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/frontpoint/"
+  }, {
+    "name" : "ФудСтор",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fudstor/"
+  }, {
+    "name" : "Фьюжнтех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fyujnteh/"
+  }, {
+    "name" : "ФьюриЛаинГрупп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/fyurilaingrupp/"
+  }, {
+    "name" : "Хагрид",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/hagrid/"
+  }, {
+    "name" : "Хай Лэвэл",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/khay-level/"
+  }, {
+    "name" : "ХайКво Солюшенс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/haykvo-solyushens/"
+  }, {
+    "name" : "Хайкор Геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/khaykor-geymz/"
+  }, {
+    "name" : "Хайэнд Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/hayend-sistems/"
+  }, {
+    "name" : "Харброс Солюшинс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kharbros-solyushins/"
+  }, {
+    "name" : "ХелсМэй",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/khelsmey/"
+  }, {
+    "name" : "Хитгеймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/khitgeyms/"
+  }, {
+    "name" : "ХитГрупп",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/khitgrupp/"
+  }, {
+    "name" : "ХолиБай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/kholibay/"
+  }, {
+    "name" : "Хьюман Аппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/human-apps/"
+  }, {
+    "name" : "Хьюмен Систем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/hyumen-sistem/"
+  }, {
+    "name" : "Центр банковских технологий",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/centr-bankovskih-tehnologiy/"
+  }, {
+    "name" : "Центр информационных ресурсов и коммуникаций",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsentr-informatsionnykh-resursov-i-kommunikatsiy/"
+  }, {
+    "name" : "Центр информационных технологий Биконсалт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/centr-informacionnyh-tehnologiy-bikonsalt/"
+  }, {
+    "name" : "Центр Корпоративных Технологий",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsentr-korporativnykh-tekhnologiy/"
+  }, {
+    "name" : "Центр прикладного искусственного интеллекта",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsentr-prikladnogo-iskusstvennogo-intellekta/"
+  }, {
+    "name" : "ЦЕНТР ПРОГРАММНЫХ ИННОВАЦИЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsentr-programmnykh-innovatsiy/"
+  }, {
+    "name" : "Центр Разработки ПИ ЭС ЭЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/centr-razrabotki-pi-es-ey/"
+  }, {
+    "name" : "Центр систем идентификации",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/centr-sistem-identifikacii/"
+  }, {
+    "name" : "Центр управления информационными ресурсами \"ЦВР-Октябрьский\"",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsentr-upravleniya-informatsionnymi-resursami-tsvr-oktyabrskiy/"
+  }, {
+    "name" : "Центр цифрового развития",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/institut-prikladnyh-programmnyh-sistem/"
+  }, {
+    "name" : "ЦИТ Минтруда и соцзащиты",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cit-mintruda-i-soczashchity/"
+  }, {
+    "name" : "ЦИТРЕА СОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/citrea-soft/"
+  }, {
+    "name" : "ЦИФКОМ БиУай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsifkom-biuay/"
+  }, {
+    "name" : "ЦИФРОВАЯ ГАРАНТИЯ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsifrovaya-garantiya/"
+  }, {
+    "name" : "Цифровая реанимация",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsifrovaya-reanimatsiya/"
+  }, {
+    "name" : "Цифровой двойник",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/digital-twin/"
+  }, {
+    "name" : "Цифровые платежные алгоритмы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/digital-payment-algorithms/"
+  }, {
+    "name" : "Цифровые платформы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cifrovye-platformy/"
+  }, {
+    "name" : "Цифровые экосистемы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/tsifrovye-ekosistemy/"
+  }, {
+    "name" : "ЦНИИТУ-ИТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cniitu-it/"
+  }, {
+    "name" : "ЦРМБАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/crmby/"
+  }, {
+    "name" : "Частное предприятие АЛАВИР",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/chastnoe-predpriyatie-alavir/"
+  }, {
+    "name" : "Чейнсав Геймс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cheynsav-geyms/"
+  }, {
+    "name" : "ЧЕМПИОН СИСТЕМ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/chempion-sistem/"
+  }, {
+    "name" : "Чериш Дев",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/cherish-dev/"
+  }, {
+    "name" : "Чиллтраф",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/chilltraf/"
+  }, {
+    "name" : "Чип Десижн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/chip-desizhn/"
+  }, {
+    "name" : "Шеп Пар - Би Пи Эм",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/shep-par-bi-pi-em/"
+  }, {
+    "name" : "ШЕРКЕЙ Лабс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/sklabs/"
+  }, {
+    "name" : "Штайнпильц Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/shtaynpilts-bel/"
+  }, {
+    "name" : "Эверданс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/everdans/"
+  }, {
+    "name" : "Эдельсофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/instinktools/"
+  }, {
+    "name" : "ЭдуТех Солюшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eduteh-solyushn/"
+  }, {
+    "name" : "ЭИРКЛАУД",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eirklaud/"
+  }, {
+    "name" : "Эй Ай Нова",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ainova/"
+  }, {
+    "name" : "ЭйДжи Продакшн",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eydji-prodakshn/"
+  }, {
+    "name" : "ЭйДжи Софтваре",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eydji-softvare/"
+  }, {
+    "name" : "Эйч Кью Системз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eych-kyu-sistemz/"
+  }, {
+    "name" : "Эквай",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ekvay/"
+  }, {
+    "name" : "Экономика-софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ekonomika-soft/"
+  }, {
+    "name" : "Экс Пи Граф",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eks-pi-graf/"
+  }, {
+    "name" : "Эксадел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eksadel/"
+  }, {
+    "name" : "ЭКСАТ-ЛАБ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eksat-lab/"
+  }, {
+    "name" : "ЭКСАХАУС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eksakhaus/"
+  }, {
+    "name" : "Эксон Ай Ти",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ekson-ay-ti/"
+  }, {
+    "name" : "Эксперт Софтваре Девелопмент",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ekspert-softvare-development/"
+  }, {
+    "name" : "Экспертный Инновационный Инжиниринг",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/expert-innovative-engineering/"
+  }, {
+    "name" : "ЭксПик Тех",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/xpik-tech/"
+  }, {
+    "name" : "ЭкстБел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ekstbel/"
+  }, {
+    "name" : "Эктив Технолоджис",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ektiv-tehnolodjis/"
+  }, {
+    "name" : "Электронная экономика",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elektronnaya-ekonomika/"
+  }, {
+    "name" : "Электронное ДЕЛО",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elektronnoe-delo/"
+  }, {
+    "name" : "Электронные документы и накладные",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elektronnye-dokumenty-i-nakladnye/"
+  }, {
+    "name" : "Электронные Системы и Сервисы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elektronnye-sistemy-i-servisy/"
+  }, {
+    "name" : "Элементри",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elementri/"
+  }, {
+    "name" : "ЭЛИТСОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elitsoft/"
+  }, {
+    "name" : "Эллипсис Лэб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ellipsis-leb/"
+  }, {
+    "name" : "ЭлмоСофт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/elmosoft/"
+  }, {
+    "name" : "Эм Ай Сорс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/em-ay-sors/"
+  }, {
+    "name" : "Эмбедид Солюшнз БЛР",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/embedid-solyushnz-blr/"
+  }, {
+    "name" : "Эмит Текнолоджи",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/emit-teknolodzhi/"
+  }, {
+    "name" : "ЭмКун Геймз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/emkun-geymz/"
+  }, {
+    "name" : "ЭМПИ СОЛЮШНС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/empi-solyushns/"
+  }, {
+    "name" : "ЭН ДЖИ ПИ СОФТ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ngp-soft/"
+  }, {
+    "name" : "ЭнВиПи Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/pvz/"
+  }, {
+    "name" : "ЭнГрем",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ooo-engrem/"
+  }, {
+    "name" : "ЭНЭКА",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/eneca/"
+  }, {
+    "name" : "ЭПАМ Системз",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/epam-sistemz/"
+  }, {
+    "name" : "Эполь Софт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/epol-soft/"
+  }, {
+    "name" : "ЭППИФАЙ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/bidji-soft/"
+  }, {
+    "name" : "Эргалио",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ergalio/"
+  }, {
+    "name" : "Эс-Крипто",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/s-crypto/"
+  }, {
+    "name" : "ЭстерДиджитал Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/ooo-esterdidzhital-bel/"
+  }, {
+    "name" : "ЭтаКар Системс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/etakar-sistems/"
+  }, {
+    "name" : "Эфкон диджитал",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/efkon-didzhital/"
+  }, {
+    "name" : "Эффективные программы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/effektivnye-programmy/"
+  }, {
+    "name" : "Эффектура",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/effektura/"
+  }, {
+    "name" : "Эффишентли ЕЕ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/effishentli-ee/"
+  }, {
+    "name" : "Ю Технологии",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/y-technologies/"
+  }, {
+    "name" : "ЮБИСПЭЙС",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/softakom/"
+  }, {
+    "name" : "Ювеком системы",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yuvekom-sistemy/"
+  }, {
+    "name" : "ЮВИТКОМ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yuvitkom/"
+  }, {
+    "name" : "Юзергейт",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yuzergeyt/"
+  }, {
+    "name" : "Юзтех Бел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yuztekh-bel/"
+  }, {
+    "name" : "ЮКОЛА-ИНФО-Брест",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yukola-info-brest/"
+  }, {
+    "name" : "ЮниАппс",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yuniapps/"
+  }, {
+    "name" : "ЮНИДЕВ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/dots-bel/"
+  }, {
+    "name" : "Юник Лаб",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yunik-lab/"
+  }, {
+    "name" : "ЮЭКСПИ",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yuekspi/"
+  }, {
+    "name" : "ЯндексБел",
+    "website" : "",
+    "profileUrl" : "https://park.by/residents/yandeksbel/"
+  } ]
+}

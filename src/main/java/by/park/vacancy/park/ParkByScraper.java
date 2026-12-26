@@ -15,6 +15,10 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
+import java.util.concurrent.TimeUnit;
 
 public final class ParkByScraper {
 
@@ -39,7 +43,77 @@ public final class ParkByScraper {
         this.pageFetcher = pageFetcher;
     }
 
+    public List<Company> scrapeResidentDirectory() throws IOException {
+        Map<String, CompanyStub> stubs = loadCatalogStubs();
+        List<Company> companies = new ArrayList<>();
+        for (CompanyStub stub : stubs.values()) {
+            companies.add(new Company(stub.name, "", stub.profileUrl));
+        }
+        log.info("Collected {} resident names from park.by catalog", companies.size());
+        return companies;
+    }
+
     public List<Company> scrapeResidents() throws IOException {
+        return resolveWebsites(scrapeResidentDirectory());
+    }
+
+    public List<Company> resolveWebsites(List<Company> residents) {
+        List<Company> companies = new ArrayList<>();
+        if (residents == null || residents.isEmpty()) {
+            return companies;
+        }
+        log.info("Resolving websites for {} PVT residents with {} threads",
+                residents.size(), ScraperConfig.THREAD_POOL_SIZE);
+        ExecutorService pool = Executors.newFixedThreadPool(ScraperConfig.THREAD_POOL_SIZE);
+        try {
+            List<Future<Company>> futures = new ArrayList<>();
+            for (Company resident : residents) {
+                futures.add(pool.submit(() -> resolveOne(resident)));
+            }
+            for (Future<Company> future : futures) {
+                try {
+                    Company company = future.get(ScraperConfig.CATALOG_TIMEOUT_MS + 1_000L, TimeUnit.MILLISECONDS);
+                    if (company != null && company.hasWebsite()) {
+                        companies.add(company);
+                    }
+                } catch (Exception e) {
+                    future.cancel(true);
+                    log.debug("Website resolution timed out: {}", e.getMessage());
+                }
+            }
+        } finally {
+            pool.shutdownNow();
+        }
+        log.info("Collected {} companies with official websites", companies.size());
+        return companies;
+    }
+
+    private Company resolveOne(Company resident) {
+        if (resident == null) {
+            return null;
+        }
+        if (resident.hasWebsite() && !ScraperConfig.isSocialUrl(resident.getWebsite())) {
+            return resident;
+        }
+        if (TextsBlank(resident.getParkProfileUrl())) {
+            return null;
+        }
+        try {
+            String website = fetchWebsiteFromProfile(resident.getParkProfileUrl());
+            if (website != null && !ScraperConfig.isSocialUrl(website)) {
+                return new Company(resident.getName(), website, resident.getParkProfileUrl());
+            }
+        } catch (Exception e) {
+            log.debug("Could not resolve website for {}: {}", resident.getName(), e.getMessage());
+        }
+        return null;
+    }
+
+    private static boolean TextsBlank(String value) {
+        return value == null || value.isBlank();
+    }
+
+    private Map<String, CompanyStub> loadCatalogStubs() throws IOException {
         Map<String, CompanyStub> stubs = new LinkedHashMap<>();
         String nextUrl = ScraperConfig.PARK_RESIDENTS_URL;
         int page = 0;
@@ -60,21 +134,7 @@ public final class ParkByScraper {
             String href = next.attr("abs:href");
             nextUrl = href.isBlank() ? null : href;
         }
-
-        log.info("Found {} resident profiles, resolving websites...", stubs.size());
-        List<Company> companies = new ArrayList<>();
-        for (CompanyStub stub : stubs.values()) {
-            try {
-                String website = fetchWebsiteFromProfile(stub.profileUrl);
-                if (website != null && !ScraperConfig.isSocialUrl(website)) {
-                    companies.add(new Company(stub.name, website, stub.profileUrl));
-                }
-            } catch (Exception e) {
-                log.debug("Could not resolve website for {}: {}", stub.name, e.getMessage());
-            }
-        }
-        log.info("Collected {} companies with official websites", companies.size());
-        return companies;
+        return stubs;
     }
 
     private void parseCatalogPage(Document doc, Map<String, CompanyStub> stubs) {

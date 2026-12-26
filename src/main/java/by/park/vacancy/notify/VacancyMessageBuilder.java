@@ -1,41 +1,27 @@
 package by.park.vacancy.notify;
 
+import by.park.vacancy.format.DigestFormatter;
 import by.park.vacancy.model.VacancyResult;
-import by.park.vacancy.vacancy.AutomationDetector;
 
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
 
 /**
- * Builder that packs vacancy cards into Telegram-sized messages.
+ * Packs vacancy cards into Telegram-sized messages without technical match fields.
  */
 public final class VacancyMessageBuilder {
 
     private final int maxLength;
-    private final AutomationDetector automationDetector;
+    private final DigestFormatter formatter = new DigestFormatter();
 
-    public VacancyMessageBuilder(int maxLength, AutomationDetector automationDetector) {
+    public VacancyMessageBuilder(int maxLength) {
         this.maxLength = maxLength;
-        this.automationDetector = automationDetector;
     }
 
     public List<String> build(List<VacancyResult> entries) {
-        List<VacancyResult> ordered = entries.stream()
-                .sorted(Comparator
-                        .comparing(VacancyResult::isNew).reversed()
-                        .thenComparing(automationDetector::isAutomation).reversed())
-                .toList();
-
         List<String> messages = new ArrayList<>();
         StringBuilder buffer = new StringBuilder();
-
-        long newCount = ordered.stream().filter(VacancyResult::isNew).count();
-        String header = "📋 <b>QA-вакансии</b>: " + ordered.size()
-                + " · 🔥 новых: " + newCount;
-        buffer.append(header);
-
-        for (VacancyResult entry : ordered) {
+        for (VacancyResult entry : entries) {
             String block = formatVacancyBlock(entry);
             if (block.length() > maxLength) {
                 flush(buffer, messages);
@@ -55,31 +41,7 @@ public final class VacancyMessageBuilder {
     }
 
     String formatVacancyBlock(VacancyResult entry) {
-        boolean automation = automationDetector.isAutomation(entry);
-        String title = highlightTitle(entry.isNew(), automation);
-        String jobTitle = escapeHtml(entry.getJobTitle());
-        if (entry.isNew() || automation) {
-            jobTitle = "🔥 " + jobTitle;
-        }
-        return title + "\n"
-                + "🏢 <b>Компания:</b> " + escapeHtml(entry.getCompanyName()) + "\n"
-                + "💼 <b>Вакансия:</b> " + jobTitle + "\n"
-                + "🎯 <b>Приоритет:</b> " + escapeHtml(entry.getPriority()) + "\n"
-                + "🔑 <b>Совпадение:</b> " + escapeHtml(entry.getMatchedKeywords()) + "\n"
-                + "🔗 <a href=\"" + escapeAttribute(entry.getVacancyUrl()) + "\">Открыть вакансию</a>";
-    }
-
-    static String highlightTitle(boolean isNew, boolean automation) {
-        if (isNew && automation) {
-            return "🔥🔥 <b>NEW</b> · <b>AQA</b> · новая вакансия по автоматизации";
-        }
-        if (isNew) {
-            return "🔥 <b>NEW</b> · новая QA-вакансия";
-        }
-        if (automation) {
-            return "🔥 <b>AQA</b> · автоматизация тестирования";
-        }
-        return "📋 <b>QA-вакансия</b>";
+        return formatter.vacancyBlock(entry);
     }
 
     static String escapeHtml(String value) {

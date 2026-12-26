@@ -1,46 +1,46 @@
 package by.park.vacancy.notify;
 
 import by.park.vacancy.model.VacancyResult;
-import by.park.vacancy.support.FixtureLoader;
-import by.park.vacancy.vacancy.AutomationDetector;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
 import java.util.Set;
 
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class VacancyMessageBuilderTest {
 
     @Test
-    void highlightsNewAndAutomationVacancies() throws Exception {
-        AutomationDetector detector = new AutomationDetector(
-                FixtureLoader.filters("filters/test-search-filters.txt"));
-        VacancyMessageBuilder builder = new VacancyMessageBuilder(4096, detector);
+    void rendersPvtBadgeAndHidesTechnicalFields() {
+        VacancyMessageBuilder builder = new VacancyMessageBuilder(4096);
+        VacancyResult pvt = vacancy("Acme", "AQA automation", true)
+                .withDetails("2000 BYN", "удалёнка", "");
+        VacancyResult regular = vacancy("Beta", "Alpha-QA", false);
+        String payload = String.join("\n", builder.build(List.of(pvt, regular)));
 
-        VacancyResult freshAutomation = sample("Acme", "AQA automation", true);
-        VacancyResult oldManual = sample("Beta", "Alpha-QA", false);
-        String payload = String.join("\n", builder.build(List.of(freshAutomation, oldManual)));
-
-        assertTrue(payload.contains("🔥🔥"));
-        assertTrue(payload.contains("NEW"));
-        assertTrue(payload.contains("AQA"));
+        assertTrue(payload.contains("✅"));
+        assertTrue(payload.contains("ПВТ"));
+        assertFalse(payload.contains("🇧🇾"));
+        assertFalse(payload.contains("Резидент ПВТ"));
+        assertTrue(payload.contains("2000 BYN"));
+        assertTrue(payload.contains("Откликнуться на вакансию"));
+        assertFalse(payload.contains("Приоритет"));
+        assertFalse(payload.contains("Совпадение"));
         assertTrue(payload.contains("Beta"));
     }
 
     @Test
-    void splitsMessagesWhenLimitIsExceeded() throws Exception {
-        AutomationDetector detector = new AutomationDetector(
-                FixtureLoader.filters("filters/test-search-filters.txt"));
-        VacancyMessageBuilder builder = new VacancyMessageBuilder(120, detector);
+    void splitsMessagesWhenLimitIsExceeded() {
+        VacancyMessageBuilder builder = new VacancyMessageBuilder(120);
         List<String> messages = builder.build(List.of(
-                sample("One", "Alpha-QA", true),
-                sample("Two", "Alpha-QA", true)
+                vacancy("One", "Alpha-QA", true),
+                vacancy("Two", "Alpha-QA", true)
         ));
         assertTrue(messages.size() >= 2);
     }
 
-    private static VacancyResult sample(String company, String title, boolean isNew) {
+    private static VacancyResult vacancy(String company, String title, boolean pvt) {
         return new VacancyResult(
                 company,
                 "https://acme.example/",
@@ -49,7 +49,7 @@ class VacancyMessageBuilderTest {
                 "https://acme.example/jobs/" + company,
                 "GENERAL_QA",
                 Set.of(title),
-                isNew
-        );
+                true
+        ).withPvtResident(pvt);
     }
 }
