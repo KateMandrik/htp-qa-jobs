@@ -77,10 +77,11 @@ public final class DigestFormatter {
                     .append(vacancyWord(count));
         }
         digest.append("\n\n#QA #AQA #вакансии");
-        if (digest.length() > TELEGRAM_SAFE_LIMIT) {
-            throw new IllegalStateException("Main digest exceeds Telegram limit: " + digest.length());
+        String html = "<blockquote>" + digest + "</blockquote>";
+        if (html.length() > TELEGRAM_SAFE_LIMIT) {
+            throw new IllegalStateException("Main digest exceeds Telegram limit: " + html.length());
         }
-        return digest.toString();
+        return html;
     }
 
     public List<String> formatGroupPosts(GroupBucket group) {

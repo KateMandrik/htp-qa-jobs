@@ -30,7 +30,12 @@ class TelegramNotifierTest {
         assertTrue(card.contains("ПВТ"));
         assertFalse(card.contains("🇧🇾"));
         assertFalse(card.contains("Приоритет"));
-        assertTrue(client.edited().get(0).contains("https://t.me/channel/"));
+        String mainDigest = client.edited().get(0);
+        assertTrue(mainDigest.startsWith("<blockquote>"));
+        assertTrue(mainDigest.endsWith("</blockquote>"));
+        assertTrue(mainDigest.contains("<b>"));
+        assertTrue(mainDigest.contains("<a href=\"https://t.me/channel/"));
+        assertTrue(mainDigest.contains("https://t.me/channel/"));
     }
 
     @Test
