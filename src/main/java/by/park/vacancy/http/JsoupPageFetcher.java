@@ -18,9 +18,15 @@ public final class JsoupPageFetcher implements PageFetcher {
     private static final Logger log = LoggerFactory.getLogger(JsoupPageFetcher.class);
 
     private final int retryAttempts;
+    private final int timeoutMs;
 
     public JsoupPageFetcher(int retryAttempts) {
+        this(retryAttempts, ScraperConfig.READ_TIMEOUT_MS);
+    }
+
+    public JsoupPageFetcher(int retryAttempts, int timeoutMs) {
         this.retryAttempts = Math.max(1, retryAttempts);
+        this.timeoutMs = Math.max(1_000, timeoutMs);
     }
 
     @Override
@@ -34,7 +40,6 @@ public final class JsoupPageFetcher implements PageFetcher {
             } catch (IOException e) {
                 last = e;
                 log.debug("GET {} failed on attempt {}/{}: {}", url, attempt, retryAttempts, e.getMessage());
-                sleepBackoff(attempt);
             }
         }
         throw last != null ? last : new IOException("GET failed: " + url);
@@ -55,7 +60,6 @@ public final class JsoupPageFetcher implements PageFetcher {
             } catch (IOException e) {
                 last = e;
                 log.debug("POST {} failed on attempt {}/{}: {}", url, attempt, retryAttempts, e.getMessage());
-                sleepBackoff(attempt);
             }
         }
         throw last != null ? last : new IOException("POST failed: " + url);
@@ -79,10 +83,10 @@ public final class JsoupPageFetcher implements PageFetcher {
         }
     }
 
-    private static Connection connect(String url) {
+    private Connection connect(String url) {
         return Jsoup.connect(url)
                 .userAgent(ScraperConfig.USER_AGENT)
-                .timeout(ScraperConfig.READ_TIMEOUT_MS)
+                .timeout(timeoutMs)
                 .ignoreHttpErrors(true)
                 .followRedirects(true)
                 .maxBodySize(0);
@@ -91,14 +95,6 @@ public final class JsoupPageFetcher implements PageFetcher {
     private static void ensureSuccess(String url, int status) throws IOException {
         if (status < 200 || status >= 400) {
             throw new IOException("HTTP " + status + " for " + url);
-        }
-    }
-
-    private static void sleepBackoff(int attempt) {
-        try {
-            Thread.sleep(250L * attempt);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
         }
     }
 }

@@ -13,6 +13,7 @@ public final class Main {
 
     public static void main(String[] args) {
         log.info("PVT QA vacancy finder started");
+        enableWindowsTrustStore();
         try {
             AppConfig appConfig = AppConfig.load();
             boolean runOnce = Arrays.asList(args).contains("--once");
@@ -26,6 +27,13 @@ public final class Main {
         } catch (Exception e) {
             log.error("Fatal error: {}", e.getMessage(), e);
             System.exit(1);
+        }
+    }
+
+    private static void enableWindowsTrustStore() {
+        String os = System.getProperty("os.name", "").toLowerCase();
+        if (os.contains("win") && System.getProperty("javax.net.ssl.trustStoreType") == null) {
+            System.setProperty("javax.net.ssl.trustStoreType", "Windows-ROOT");
         }
     }
 }

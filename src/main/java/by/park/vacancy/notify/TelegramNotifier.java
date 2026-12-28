@@ -1,32 +1,30 @@
 package by.park.vacancy.notify;
 
 import by.park.vacancy.config.AppConfig;
+import by.park.vacancy.format.DigestFormatter;
 import by.park.vacancy.model.VacancyResult;
-import by.park.vacancy.vacancy.AutomationDetector;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public final class TelegramNotifier {
 
     private static final Logger log = LoggerFactory.getLogger(TelegramNotifier.class);
-    private static final int TELEGRAM_MAX_MESSAGE_LENGTH = 4096;
-    private static final int PAUSE_MS = 300;
+    private static final int PAUSE_MS = 1000;
 
     private final AppConfig config;
     private final TelegramClient telegramClient;
-    private final VacancyMessageBuilder messageBuilder;
+    private final DigestFormatter digestFormatter = new DigestFormatter();
 
-    public TelegramNotifier(AppConfig config, TelegramClient telegramClient, AutomationDetector automationDetector) {
+    public TelegramNotifier(AppConfig config, TelegramClient telegramClient) {
         this.config = config;
         this.telegramClient = telegramClient;
-        this.messageBuilder = new VacancyMessageBuilder(TELEGRAM_MAX_MESSAGE_LENGTH, automationDetector);
     }
 
     /**
-     * Publishes the full current match list when at least one vacancy is new.
-     * New and automation roles are highlighted in the message body.
+     * Publishes a two-level digest of new vacancies: starter post, group posts, then edited index.
      *
      * @return {@code true} when nothing needed to be sent or every message was delivered
      */
@@ -39,28 +37,45 @@ public final class TelegramNotifier {
             return false;
         }
 
-        long newCount = results.stream().filter(VacancyResult::isNew).count();
-        if (results.isEmpty() || newCount == 0) {
+        List<VacancyResult> fresh = results.stream().filter(VacancyResult::isNew).toList();
+        if (fresh.isEmpty()) {
             log.info("No new vacancies; skipping Telegram");
             return true;
         }
 
-        List<String> messages = messageBuilder.build(results);
-        int ok = 0;
-        for (String text : messages) {
-            if (telegramClient.sendHtml(text)) {
-                ok++;
-            }
+        try {
+            List<DigestFormatter.GroupBucket> groups = digestFormatter.group(fresh);
+            long mainId = telegramClient.sendHtml(digestFormatter.starterDigest());
+            log.info("Posted starter digest message_id={}", mainId);
             pause();
-        }
-        if (ok < messages.size()) {
-            log.error("Telegram delivered {}/{} message(s); check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID",
-                    ok, messages.size());
+
+            List<String> links = new ArrayList<>();
+            for (DigestFormatter.GroupBucket group : groups) {
+                List<String> posts = digestFormatter.formatGroupPosts(group);
+                long firstId = 0L;
+                for (int part = 0; part < posts.size(); part++) {
+                    long messageId = telegramClient.sendHtml(posts.get(part));
+                    if (part == 0) {
+                        firstId = messageId;
+                    }
+                    log.info("Published group {} part {}/{} message_id={}",
+                            group.group().title(), part + 1, posts.size(), messageId);
+                    pause();
+                }
+                if (firstId <= 0L) {
+                    throw new IllegalStateException("Group post id is missing for " + group.group().title());
+                }
+                links.add(ChannelLinks.messageUrl(config.getTelegramChatId(), firstId));
+            }
+
+            String mainDigest = digestFormatter.formatMainDigest(groups, links);
+            telegramClient.editHtml(mainId, mainDigest);
+            log.info("Updated main digest message_id={} with {} group links", mainId, links.size());
+            return true;
+        } catch (Exception e) {
+            log.error("Telegram digest publish failed: {}", e.getMessage(), e);
             return false;
         }
-        log.info("Sent {} Telegram message(s) for {} vacancy record(s), {} new",
-                messages.size(), results.size(), newCount);
-        return true;
     }
 
     private static void pause() {

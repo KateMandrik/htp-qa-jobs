@@ -2,5 +2,7 @@ package by.park.vacancy.notify;
 
 public interface TelegramClient {
 
-    boolean sendHtml(String text);
+    long sendHtml(String text);
+
+    void editHtml(long messageId, String text);
 }

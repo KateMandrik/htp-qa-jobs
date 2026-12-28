@@ -14,10 +14,14 @@ public final class ScraperConfig {
 
     public static final String USER_AGENT =
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
-    public static final int CONNECT_TIMEOUT_MS = 7_000;
-    public static final int READ_TIMEOUT_MS = 10_000;
-    public static final int THREAD_POOL_SIZE = 12;
-    public static final int HTTP_RETRY_ATTEMPTS = 3;
+    public static final String HH_API_USER_AGENT = "PVTQAFinder/1.0 (htp-qa-jobs@users.noreply.github.com)";
+    public static final int CONNECT_TIMEOUT_MS = 3_000;
+    public static final int READ_TIMEOUT_MS = 4_000;
+    public static final int AGGREGATOR_TIMEOUT_MS = 8_000;
+    public static final int CATALOG_TIMEOUT_MS = 10_000;
+    public static final int THREAD_POOL_SIZE = 35;
+    public static final int HTTP_RETRY_ATTEMPTS = 1;
+    public static final int VACANCY_PERIOD_DAYS = 3;
 
     public static final String PARK_RESIDENTS_URL = "https://park.by/residents/";
     public static final String PARK_BASE_URL = "https://park.by";

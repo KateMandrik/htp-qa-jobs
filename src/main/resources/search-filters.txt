@@ -6,8 +6,10 @@
 [job.title.patterns]
 (?iu)\bавтотестировщик\w*\b
 (?iu)\bтестировщик(?!\s+по\s+1с)\w*\b
-(?iu)\bинженер\s+по\s+(автоматизированному\s+)?тестированию\b
-(?iu)\bспециалист\s+по\s+(автоматизированному\s+)?тестированию\b
+(?iu)\bинженер\s+по\s+(?:\p{L}+\s+){0,2}тестированию\b
+(?iu)\bспециалист\s+по\s+(?:\p{L}+\s+){0,2}тестированию\b
+(?iu)\bquality\s+assurance\b
+(?iu)\bmanual\s+qa\b
 (?iu)\bинженер[-\s]?qa\b
 (?iu)\bqa\s*/\s*aqa\b
 (?iu)\bqa\s+(automation\s+)?engineer\b
@@ -16,6 +18,11 @@
 (?iu)\btest\s+automation\s+engineer\b
 (?iu)\bquality\s+assurance\s+engineer\b
 (?iu)\bsdet\b
+(?iu)\bqc\s+engineer\b
+(?iu)\bquality\s+control\b
+(?iu)\bинженер\s+по\s+качеству\b
+(?iu)\bqa\s+lead\b
+(?iu)\bqa\s+manual\b
 
 [stack.keywords]
 Java
