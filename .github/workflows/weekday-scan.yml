@@ -38,7 +38,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add found_vacancies.csv posted_vacancies.json pvt_residents_cache.json active_pvt_career_urls.json pvt_companies_cache.json data/vacancies_stats.jsonl
+          for file in found_vacancies.csv posted_vacancies.json pvt_residents_cache.json active_pvt_career_urls.json pvt_companies_cache.json data/vacancies_stats.jsonl; do
+            if [ -e "$file" ]; then
+              git add "$file"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "No history changes"
             exit 0
