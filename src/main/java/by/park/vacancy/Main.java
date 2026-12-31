@@ -12,7 +12,7 @@ public final class Main {
     private static final Logger log = LoggerFactory.getLogger(Main.class);
 
     public static void main(String[] args) {
-        log.info("PVT QA vacancy finder started");
+        log.info("QA vacancy finder started");
         enableWindowsTrustStore();
         try {
             AppConfig appConfig = AppConfig.load();

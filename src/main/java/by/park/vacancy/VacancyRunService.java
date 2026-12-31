@@ -7,6 +7,7 @@ import by.park.vacancy.model.VacancyResult;
 import by.park.vacancy.notify.TelegramNotifier;
 import by.park.vacancy.park.PvtCompanyCache;
 import by.park.vacancy.source.VacancySource;
+import by.park.vacancy.vacancy.ItQaFilter;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -51,7 +52,7 @@ public final class VacancyRunService {
 
     public void runOnce() throws Exception {
         long runStarted = System.nanoTime();
-        log.info("Starting PVT-only QA vacancy scan across {} sources (PVT cache size={})",
+        log.info("Starting QA vacancy scan across {} sources (PVT cache size={})",
                 sources.size(), pvtCache.size());
 
         long collectStarted = System.nanoTime();
@@ -60,22 +61,28 @@ public final class VacancyRunService {
 
         long filterStarted = System.nanoTime();
         List<VacancyResult> collected = new ArrayList<>();
-        int droppedNonPvt = 0;
+        int pvtCount = 0;
+        int droppedNonIt = 0;
         for (VacancySource source : sources) {
             List<VacancyResult> ready = readyBySource.getOrDefault(source.sourceName(), List.of());
             for (VacancyResult vacancy : ready) {
-                if (!pvtCache.isResident(vacancy.getCompanyName(), vacancy.getWebsite())) {
-                    droppedNonPvt++;
+                if (!ItQaFilter.accept(vacancy)) {
+                    droppedNonIt++;
                     continue;
                 }
                 if (history.isDuplicate(vacancy, collected)) {
                     continue;
                 }
-                collected.add(vacancy.withPvtResident(true).withNew(true));
+                boolean pvt = pvtCache.isResident(vacancy.getCompanyName(), vacancy.getWebsite());
+                if (pvt) {
+                    pvtCount++;
+                }
+                collected.add(vacancy.withPvtResident(pvt).withNew(true));
             }
         }
-        printStep("pvt-filter-and-dedup", filterStarted);
-        log.info("Kept {} PVT vacancies, dropped {} non-residents", collected.size(), droppedNonPvt);
+        printStep("filter-and-dedup", filterStarted);
+        log.info("Kept {} IT vacancies, {} of them PVT residents, dropped {} non-IT",
+                collected.size(), pvtCount, droppedNonIt);
 
         long publishStarted = System.nanoTime();
         boolean notified = telegramNotifier.notifyNewVacancies(collected);
@@ -92,7 +99,7 @@ public final class VacancyRunService {
 
         csvExporter.write(outputPath, collected);
         printStep("total", runStarted);
-        log.info("Done. New PVT vacancies this run: {}", collected.size());
+        log.info("Done. New vacancies this run: {}", collected.size());
     }
 
     private Map<String, List<VacancyResult>> pollSourcesInParallel() {

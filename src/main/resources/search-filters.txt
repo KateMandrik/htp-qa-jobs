@@ -13,16 +13,23 @@
 (?iu)\bинженер[-\s]?qa\b
 (?iu)\bqa\s*/\s*aqa\b
 (?iu)\bqa\s+(automation\s+)?engineer\b
+(?iu)\bqa\s+automation\b
 (?iu)\bqa\s+specialist\b
 (?iu)\baqa\s+engineer\b
 (?iu)\btest\s+automation\s+engineer\b
 (?iu)\bquality\s+assurance\s+engineer\b
 (?iu)\bsdet\b
 (?iu)\bqc\s+engineer\b
-(?iu)\bquality\s+control\b
-(?iu)\bинженер\s+по\s+качеству\b
+(?iu)\btest\s+engineer\b
 (?iu)\bqa\s+lead\b
+(?iu)\bqa\b
+(?iu)\bqc\b
+(?iu)\bавтотест\w*\b
 (?iu)\bqa\s+manual\b
+(?iu)\bqa\s+analyst\b
+(?iu)\bqa\s+tester\b
+(?iu)\bsoftware\s+tester\b
+(?iu)\bsoftware\s+quality\s+engineer\b
 
 [stack.keywords]
 Java
